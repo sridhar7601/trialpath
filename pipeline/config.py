@@ -56,6 +56,7 @@ class Settings(BaseSettings):
 
     data_dir: Path = REPO_ROOT / "data"
     queries_dir: Path = REPO_ROOT / "queries"
+    web_dir: Path = REPO_ROOT / "web"
 
     @property
     def raw_dir(self) -> Path:
@@ -86,6 +87,17 @@ class Settings(BaseSettings):
     def llm_cache_dir(self) -> Path:
         """Raw LLM responses, one file per request. Git-ignored."""
         return self.data_dir / "cache" / "llm"
+
+    @property
+    def embedding_cache_dir(self) -> Path:
+        """Trial text vectors, so a rebuild does not run the model again. Git-ignored."""
+        return self.data_dir / "cache" / "embeddings"
+
+    @property
+    def seed_dir(self) -> Path:
+        """The graph as rows in JSON chunks: what the browser loads, and what a fresh
+        clone builds ``trialpath.rl`` from. Committed."""
+        return self.web_dir / "public" / "seed"
 
     @property
     def graph_path(self) -> Path:

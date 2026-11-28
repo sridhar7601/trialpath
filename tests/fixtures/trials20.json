@@ -1,0 +1,2167 @@
+[
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D002289",
+      "term": "Carcinoma, Non-Small-Cell Lung"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D047071",
+      "term": "beta-Glucans"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "beta-glucan",
+      "type": "DIETARY_SUPPLEMENT"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Non Small Cell Lung Cancer"
+    ],
+    "keywords": [
+     "NSCLC"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Louisville",
+      "country": "United States",
+      "facility": "James Graham Brown Cancer Center",
+      "geoPoint": {
+       "lat": 38.25424,
+       "lon": -85.75941
+      },
+      "state": "Kentucky",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "The purpose of this study is to determine how beta-glucan affects the immune system in subjects with non-small cell lung cancer."
+   },
+   "designModule": {
+    "phases": [
+     "NA"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "AIM 2:\n\nInclusion Criteria:\n\n* suspected or definitive diagnosis of non-small cell lung cancer (NSCLC)\n* treatment naive or no treatment within 6 months prior to enrollment\n* able to swallow pills\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 3\n* absolute neutrophil count (ANC) at least 1500/microl\n* able to understand and willing to sign a written informed consent document\n\nExclusion Criteria:\n\n* history of hypersensitivity reactions attributed to beta-glucan\n* currently receiving continuous corticosteroids or other ongoing immunosuppressive therapy\n* presence of an uncontrolled intercurrent illness including but not limited to: ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n\nAIM 3:\n\nInclusion Criteria:\n\n* resectable non-small cell lung cancer (NSCLC), as determined by a thoracic surgeon\n* treatment naive\n* able to swallow pills\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 2\n* must be an operative candidate\n* absolute neutrophil count (ANC) at least 1500/microl\n* able to understand and willing to sign a written informed consent document\n\nExclusion Criteria:\n\n* history of hypersensitivity reactions attributed to beta-glucan\n* currently receiving continuous corticosteroids or other ongoing immunosuppressive therapy\n* presence of an uncontrolled intercurrent illness including but not limited to: ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "The Effect of Beta-glucan in Non-Small Cell Lung Cancer",
+    "nctId": "NCT00682032",
+    "officialTitle": "Beta-glucan's Immuno-modulatory Effect on Non-Small Cell Lung Cancer"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "University of Louisville"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2025-01-10"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D015179",
+      "term": "Colorectal Neoplasms"
+     },
+     {
+      "id": "D010051",
+      "term": "Ovarian Neoplasms"
+     },
+     {
+      "id": "D013274",
+      "term": "Stomach Neoplasms"
+     },
+     {
+      "id": "D001943",
+      "term": "Breast Neoplasms"
+     },
+     {
+      "id": "D008175",
+      "term": "Lung Neoplasms"
+     },
+     {
+      "id": "D007680",
+      "term": "Kidney Neoplasms"
+     },
+     {
+      "id": "D008545",
+      "term": "Melanoma"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Autologous or Allogeneic tumor cells",
+      "type": "BIOLOGICAL"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Colorectal Cancer",
+     "Ovarian Cancer",
+     "Gastric Cancer",
+     "Breast Cancer",
+     "Lung Cancer",
+     "Kidney Cancer",
+     "Melanoma"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Jerusalem",
+      "country": "Israel",
+      "facility": "Hadassah Medical Organization",
+      "geoPoint": {
+       "lat": 31.76904,
+       "lon": 35.21633
+      },
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "This study is based on the finding that tumor cells that are grown in the laboratory can be modified in such a way that, when injected to the patient, they will stimulate his/her immune response. This approach will be evaluated in patients with melanoma and colorectal, gastric, ovarian, breast, lung and kidney epithelial cancer. Tumor cells grown in the laboratory will be modified to make them stimulatory to the immune system, irradiated to kill them, and injected to the patient eight times at two-week intervals. This protocol is expected to prolong survival of metastatic cancer patients."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* One of the following metastatic cancers: Melanoma, breast, ovary, colorectal, gastric, lung or kidney\n* Above 18 years of age\n* Failure of at least one chemotherapy protocol\n* Clinical performance status of ECOG 0,1\n* Absolute neutrophil count greater than 1000/mm3\n* Serum ALT/AST less than three times the upper limit of normal\n* Serum creatinine less than or equal to 1.6 mg/dl.\n* Must be able to understand and sign the Informed Consent document\n\nExclusion Criteria:\n\n* Below 18 years of age\n* Women who are pregnant\n* Life expectancy of less than three months",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Autologous and Allogeneic Whole Cell Cancer Vaccine for Metastatic Tumors",
+    "nctId": "NCT00722228"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Hadassah Medical Organization"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2025-10-02"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D001943",
+      "term": "Breast Neoplasms"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "MRI",
+      "type": "PROCEDURE"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Breast Cancer",
+     "Breast Cancer Non-invasive Breast Cancer"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Stanford",
+      "country": "United States",
+      "facility": "Stanford University School of Medicine",
+      "geoPoint": {
+       "lat": 37.42411,
+       "lon": -122.16608
+      },
+      "state": "California",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "To compare magnetic resonance imaging (MRI) with more well established diagnostic imaging techniques to determine which method best finds and defines breast cancer."
+   },
+   "designModule": {
+    "phases": [
+     "NA"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "INCLUSION CRITERIA\n\n* Female\n* Documented breast physical examination,\n* Documented mammography within 3 months of the MR studies\n* Palpable or mammographically-detected suspect breast lesions\n* Women who have already undergone lumpectomy for breast cancer and have post-biopsy/post-radiation changes will be eligible if they have mammographically-detected or palpable breast abnormalities which are sufficiently suspicious to merit core needle or surgical biopsy.\n\nEXCLUSION CRITERIA:\n\n* Male by birth\n* Able to complete the MR examination. Subjects will be interviewed by one of the investigators for the usual contraindications to\n* MR contraindications including\n* Pacemakers\n* Metallic implants\n* Severe claustrophobia\n* Aneurysm clips\n* Pregnancy\n* Current lactation\n* Other conditions precluding proximity to a strong magnetic field.\n* Received an enhanced MR procedure within 48 hours,\n* Iodinated contrast within six hours,\n* Known sensitivity to MR contrast agents,\n* Not likely to complete the study in full or\n* Other clinical reason which would preclude participation in the protocol.",
+    "healthyVolunteers": true,
+    "minimumAge": "21 Years",
+    "sex": "FEMALE",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Magnetic Resonance Imaging of Breast Cancer",
+    "nctId": "NCT01035112",
+    "officialTitle": "Magnetic Resonance Imaging of Breast Cancer"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Stanford University"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-07-01"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D015179",
+      "term": "Colorectal Neoplasms"
+     },
+     {
+      "id": "D010190",
+      "term": "Pancreatic Neoplasms"
+     },
+     {
+      "id": "D010051",
+      "term": "Ovarian Neoplasms"
+     },
+     {
+      "id": "D001943",
+      "term": "Breast Neoplasms"
+     },
+     {
+      "id": "D016889",
+      "term": "Endometrial Neoplasms"
+     },
+     {
+      "id": "D014565",
+      "term": "Urogenital Neoplasms"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "C582435",
+      "term": "pembrolizumab"
+     },
+     {
+      "id": "C024352",
+      "term": "fludarabine"
+     },
+     {
+      "id": "D003520",
+      "term": "Cyclophosphamide"
+     },
+     {
+      "id": "C082598",
+      "term": "aldesleukin"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Pembrolizumab (Keytruda)",
+      "type": "DRUG"
+     },
+     {
+      "name": "Fludarabine",
+      "type": "DRUG"
+     },
+     {
+      "name": "Cyclophosphamide",
+      "type": "DRUG"
+     },
+     {
+      "name": "Aldesleukin",
+      "type": "DRUG"
+     },
+     {
+      "name": "Young TIL",
+      "type": "BIOLOGICAL"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Metastatic Colorectal Cancer",
+     "Metastatic Pancreatic Cancer",
+     "Metastatic Ovarian Cancer",
+     "Metastatic Breast Carcinoma",
+     "Metastatic Endocrine Tumors/ Neuroendocrine Tumors"
+    ],
+    "keywords": [
+     "Digestive Tract Cancers",
+     "Breast Cancer",
+     "Endocrine Tumors",
+     "Ovarian/Endometrial Cancer",
+     "Genitourinary Cancer"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Bethesda",
+      "country": "United States",
+      "facility": "National Institutes of Health Clinical Center",
+      "geoPoint": {
+       "lat": 38.98067,
+       "lon": -77.10026
+      },
+      "state": "Maryland",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "Background:\n\nThe NCI Surgery Branch has developed an experimental therapy that involves taking white blood cells from patients' tumors, growing them in the laboratory in large numbers, and then giving the cells back to the patient. These cells are called Tumor Infiltrating Lymphocytes, or TIL and we have given this type of treatment to over 200 patients with melanoma. Researchers want to know if TIL shrink s tumors in people with digestive tract, urothelial, breast, or ovarian/endometrial cancers. In this study, we are selecting a specific subset of white blood cells from the tumor that we think are the most effective in fighting tumors and will use only these cells in making the tumor fighting cells.\n\nObjective:\n\nThe purpose of this study is to see if these specifically selected tumor fighting cells can cause digestive tract, urothelial, breast, or ovarian/endometrial tumors to shrink and to see if this treatment is safe.\n\nEligibility:\n\n\\- Adults age 18-72 with upper or lower gastrointestinal, hepatobiliary, genitourinary, breast, ovarian/endometrial cancer, or glioblastoma refractory to standard chemotherapy.\n\nDesign:\n\nWork up stage: Patients will be seen as an outpatient at the NIH clinical Center and undergo a history and physical examination, scans, x-rays, lab tests, and other tests as needed.\n\nSurgery: If the patients meet all of the requirements for the study they will undergo surgery to remove a tumor that can be used to grow the TIL product.\n\nLeukapheresis: Patients may undergo leukapheresis to obtain additional white blood cells. (Leukapheresis is a common procedure, which removes only the white blood cells from the patient.)\n\nTreatment: Once their cells have grown, the patients will be admitted to the hospital for the conditioning chemotherapy, the TIL cells and aldesleukin. They will stay in the hospital for about 4 weeks for the treatment.\n\nFollow up: Patients will return to the clinic for a physical exam, review of side effects, lab tests, and scans about every 1-3 months for the first year, and then every 6 months to 1 year as long as their tumors are shrinking. Follow up visits will take up to 2 days.\n\n..."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "* INCLUSION CRITERIA:\n* Measurable (per RECIST v1.0 criteria), metastatic cancer of one of the following types: upper or lower gastrointestinal, hepatobiliary, genitourinary, breast, ovarian/endometrial, or endocrine tumors including neuroendocrine tumors. Patients must have at least one lesion that is resectable for TIL generation with minimal morbidity, preferentially using minimal invasive laparoscopic or thoracoscopic surgery for removal of superficial tumor deposit.\n* Confirmation of diagnosis of metastatic cancer by the NCI Laboratory of Pathology.\n* Refractory to approved standard systemic therapy. Specifically:\n\n  * Patients with metastatic colorectal cancer must have received oxaliplatin or irinotecan.\n  * Patients with hepatocellular carcinoma must have received sorafenib (Nexavar(R)), since level 1 data support a survival benefit with this agent.\n  * Patients with breast and ovarian cancer must be refractory to both first- and second-line treatments and must have received at least one second-line chemotherapy regimen.\n* Patients with 3 or fewer brain metastases that are \\< 1 cm in diameter and asymptomatic are eligible. Lesions that have been treated with stereotactic radiosurgery must be clinically stable for one month after treatment for the patient to be eligible. Patients with surgically resected brain metastases are eligible.\n* Age greater than or equal to 18 years and less than or equal to 72 years.\n* Clinical performance status of ECOG 0 or 1.\n* Patients of both sexes must be willing to practice birth control from the time of enrollment on this study and 12 months after the last dose of combined chemotherapy for individuals of child-bearing potential (IOCBP) and for four months after treatment for individuals that can father children.\n* IOCBP must have a negative pregnancy test be a pregnancy test prior to the start of treatment because of the potentially dangerous effects of the treatment on the fetus.\n\nSerology\n\n* Seronegative for HIV antibody. (The experimental treatment being evaluated in this protocol depends on an intact immune system. Patients who are HIV seropositive may have decreased immune-competence and thus may be less responsive to the experimental treatment and more susceptible to its toxicities.)\n* Seronegative for hepatitis B antigen, and seronegative for hepatitis C antibody. If hepatitis C antibody test is positive, then the patient must be tested for the presence of antigen by RT-PCR and be HCV RNA negative.\n\nHematology\n\n* ANC \\> 1000/mm\\^3 without the support of filgrastim\n* WBC greater than or equal to 2500/mm\\^3\n* Platelet count greater than or equal to 80,000/mm\\^3\n* Hemoglobin \\> 8.0 g/dL. Subjects may be transfused to reach this cut-off.\n\nChemistry\n\n* Serum ALT/AST less than or equal to 5.0 x ULN\n* Serum creatinine less than or equal to 1.5 x ULN\n* Total bilirubin less than or equal to 2.0 mg/dL, except in patients with Gilbert s Syndrome, who must have a total bilirubin \\< 3.0 mg/dL.\n* Patients must have completed any prior systemic therapy at the time of enrollment.\n\nNote: Patients may have undergone minor surgical procedures or limited field radiotherapy within the four weeks prior to enrollment, as long as related major organ toxicities have recovered to less than or equal to grade 1.\n\n* Ability of subject to understand and the willingness to sign a written informed consent document.\n* Willing to sign a durable power of attorney.\n* Subjects must be co-enrolled on protocol 03-C-0277.\n\nEXCLUSION CRITERIA:\n\n* Participants who are pregnant or nursing because of the potentially dangerous effects of the treatment on the fetus or infant.\n* Concurrent systemic steroid therapy.\n* Active systemic infections requiring anti-infective treatment, coagulation disorders, or any other active or uncompensated major medical illnesses.\n* Advanced primary with impeding occlusion, perforation or bleeding, dependent on transfusion.\n* Any form of primary immunodeficiency (such as Severe Combined Immunodeficiency Disease and AIDS).\n* History of major organ autoimmune disease.\n* Grade 3 or 4 major organ irAEs clinically attributed to anti-PD-1/PD-L1 therapy.\n* Concurrent opportunistic infections (The experimental treatment being evaluated in this protocol depends on an intact immune system. Patients who have decreased immunecompetence may be less responsive to the experimental treatment and more susceptible to its toxicities.)\n* History of severe immediate hypersensitivity reaction to cyclophosphamide, fludarabine, or aldesleukin.\n* History of coronary revascularization or ischemic symptoms.\n* For select patients with a clinical history prompting cardiac evaluation: last known LVEF less than or equal to 45%.\n* Documented Child-Pugh score of B or C for hepatocellular carcinoma patients with known underlying liver dysfunction.\n* For select patients with a clinical history prompting pulmonary evaluation: known FEV1 less than or equal to 50%.\n* Patients who are receiving any other investigational agents.",
+    "healthyVolunteers": false,
+    "maximumAge": "72 Years",
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer",
+    "nctId": "NCT01174121",
+    "officialTitle": "A Phase II Study Using Short-Term Cultured, Autologous Tumor-Infiltrating Lymphocytes Following a Lymphodepleting Regimen in Metastatic Cancers Plus the Administration of Pembrolizumab"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "NIH",
+     "name": "National Cancer Institute (NCI)"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-11-12"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D001943",
+      "term": "Breast Neoplasms"
+     },
+     {
+      "id": "D002285",
+      "term": "Carcinoma, Intraductal, Noninfiltrating"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "accelerated partial breast irradiation - 3D-conformal planning",
+      "type": "RADIATION"
+     },
+     {
+      "name": "accelerated partial breast irradiation - IMRT planning",
+      "type": "RADIATION"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Breast Cancer"
+    ],
+    "keywords": [
+     "breast-conservation",
+     "adjuvant radiotherapy",
+     "breast cancer",
+     "early-stage breast cancer",
+     "DCIS",
+     "lumpectomy",
+     "accelerated partial breast irradiation",
+     "APBI",
+     "three dimensional conformal external radiotherapy",
+     "intensity modulated radiotherapy",
+     "3D CRT",
+     "IMRT"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Aurora",
+      "country": "United States",
+      "facility": "Rocky Mountain Cancer Centers - Aurora",
+      "geoPoint": {
+       "lat": 39.72943,
+       "lon": -104.83192
+      },
+      "state": "Colorado",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "Boulder",
+      "country": "United States",
+      "facility": "Rocky Mountain Cancer Centers - Boulder",
+      "geoPoint": {
+       "lat": 40.01499,
+       "lon": -105.27055
+      },
+      "state": "Colorado",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "Lakewood",
+      "country": "United States",
+      "facility": "Rocky Mountain Cancer Centers - Lakewood",
+      "geoPoint": {
+       "lat": 39.70471,
+       "lon": -105.08137
+      },
+      "state": "Colorado",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "In the setting of radiotherapy as part of breast-conservation therapy for patients with early stage breast cancer, the novel planning and delivery method of intensity modulated radiotherapy is an effective and safe alternative to the commonly-used standard 3D-conformal external beam radiotherapy, spares more normal breast and lung tissue, and may lead to improved clinical outcomes."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE3"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed disease (AJC Classification): Tis, T1, T2 (≤ 3.0 cm), N0, M0.\n* Microscopic multifocal disease is only allowed when the entire span of identified disease measures 3.0 cm or less.\n* Negative surgical margins ( ≥ 0.2 cm) after final surgery.\n* Subjects with infiltrating lobular histologies or high nuclear grade DCIS will be required to have breast MRI scanning as part of the initial staging to verify localized disease.\n* Subjects with DCIS will be included in the study only if they had an MRI prior to lumpectomy.\n* Findings on MRI scanning revealing relevant suspicion of disease outside of planned lumpectomy volume should be further evaluated by ultrasound and, if necessary biopsy, to exclude multicentric/multifocal disease.\n* Subjects with malignant calcifications on mammography will be required to have repeat mammography after surgery to ensure removal of all malignant calcifications.\n* Willing to complete additional screening requirements and meet eligibility criteria as defined in protocol Sec. 4.4.\n* Successful placement of fiducial markers for IGRT requiring nonmigrating fiducials.\n* PTV to ipsilateral breast ratio (IBR) ≤ 25 %.\n* Radiotherapy anticipated to begin within 10 weeks of lumpectomy or re-excision of margins.\n\nExclusion Criteria:\n\n* Pregnancy or breast-feeding.\n* Have collagen-vascular disease.\n* Inadequate surgical margins ( \\< 0.2 cm) after final surgery.\n* Subjects with persistent malignant/suspicious micro-calcifications.\n* Gross multifocal disease and microscopic disease greater than 3.0 cm.",
+    "healthyVolunteers": false,
+    "minimumAge": "40 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Intensity Modulated Radiotherapy (IMRT) vs. 3D-conformal Accelerated Partial Breast Irradiation (APBI) for Early Stage Breast Cancer After Lumpectomy",
+    "nctId": "NCT01185132",
+    "officialTitle": "A Phase III Randomized Study Comparing Intensity Modulated Planning Versus 3-Dimensional Planning for Accelerated Partial Breast Radiotherapy"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Rocky Mountain Cancer Centers"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2014-06-26"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D006258",
+      "term": "Head and Neck Neoplasms"
+     },
+     {
+      "id": "D009369",
+      "term": "Neoplasms"
+     },
+     {
+      "id": "D013005",
+      "term": "Somatostatinoma"
+     },
+     {
+      "id": "D015179",
+      "term": "Colorectal Neoplasms"
+     },
+     {
+      "id": "D007012",
+      "term": "Hypopharyngeal Neoplasms"
+     },
+     {
+      "id": "D000077274",
+      "term": "Nasopharyngeal Carcinoma"
+     },
+     {
+      "id": "D009959",
+      "term": "Oropharyngeal Neoplasms"
+     },
+     {
+      "id": "D007822",
+      "term": "Laryngeal Neoplasms"
+     },
+     {
+      "id": "D009362",
+      "term": "Neoplasm Metastasis"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Exercise Intervention",
+      "type": "BEHAVIORAL"
+     },
+     {
+      "name": "Health Telemonitoring",
+      "type": "OTHER"
+     },
+     {
+      "name": "Health Telemonitoring",
+      "type": "OTHER"
+     },
+     {
+      "name": "Health Telemonitoring",
+      "type": "OTHER"
+     },
+     {
+      "name": "Health Telemonitoring",
+      "type": "OTHER"
+     },
+     {
+      "name": "Health Telemonitoring",
+      "type": "OTHER"
+     },
+     {
+      "name": "Quality-of-Life Assessment",
+      "type": "OTHER"
+     },
+     {
+      "name": "Questionnaire Administration",
+      "type": "OTHER"
+     },
+     {
+      "name": "Health Telemonitoring",
+      "type": "OTHER"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Malignant Head and Neck Neoplasm",
+     "Malignant Neoplasm",
+     "Metastatic Malignant Neoplasm in the Neck",
+     "Metastatic Malignant Neoplasm in the Uterine Cervix",
+     "Pancreatic Adenocarcinoma",
+     "Pancreatic Neuroendocrine Carcinoma",
+     "Recurrent Colorectal Carcinoma",
+     "Stage I Colorectal Cancer AJCC v6 and v7",
+     "Stage I Hypopharyngeal Carcinoma AJCC v7",
+     "Stage I Major Salivary Gland Cancer AJCC v7",
+     "Stage I Nasopharyngeal Carcinoma AJCC v7",
+     "Stage I Oral Cavity Cancer AJCC v6 and v7",
+     "Stage I Oropharyngeal Carcinoma AJCC v6 and v7",
+     "Stage II Colorectal Cancer AJCC v7",
+     "Stage II Hypopharyngeal Carcinoma AJCC v6 and v7",
+     "Stage II Major Salivary Gland Cancer AJCC v7",
+     "Stage II Nasopharyngeal Carcinoma AJCC v7",
+     "Stage II Oral Cavity Cancer AJCC v6 and v7",
+     "Stage II Oropharyngeal Carcinoma AJCC v6 and v7",
+     "Stage IIA Colorectal Cancer AJCC v7",
+     "Stage IIB Colorectal Cancer AJCC v7",
+     "Stage IIC Colorectal Cancer AJCC v7",
+     "Stage III Colorectal Cancer AJCC v7",
+     "Stage III Hypopharyngeal Carcinoma AJCC v7",
+     "Stage III Laryngeal Cancer AJCC v6 and v7",
+     "Stage III Major Salivary Gland Cancer AJCC v7",
+     "Stage III Nasopharyngeal Carcinoma AJCC v7",
+     "Stage III Oral Cavity Cancer AJCC v6 and v7",
+     "Stage III Oropharyngeal Carcinoma AJCC v7",
+     "Stage IIIA Colorectal Cancer AJCC v7",
+     "Stage IIIB Colorectal Cancer AJCC v7",
+     "Stage IIIC Colorectal Cancer AJCC v7",
+     "Stage IV Colorectal Cancer AJCC v7",
+     "Stage IVA Colorectal Cancer AJCC v7",
+     "Stage IVA Hypopharyngeal Carcinoma AJCC v7",
+     "Stage IVA Laryngeal Cancer AJCC v7",
+     "Stage IVA Major Salivary Gland Cancer AJCC v7",
+     "Stage IVA Nasopharyngeal Carcinoma AJCC v7",
+     "Stage IVA Oral Cavity Cancer AJCC v6 and v7",
+     "Stage IVA Oropharyngeal Carcinoma AJCC v7",
+     "Stage IVB Colorectal Cancer AJCC v7",
+     "Stage IVB Hypopharyngeal Carcinoma AJCC v7",
+     "Stage IVB Laryngeal Cancer AJCC v7",
+     "Stage IVB Major Salivary Gland Cancer AJCC v7",
+     "Stage IVB Nasopharyngeal Carcinoma AJCC v7",
+     "Stage IVB Oral Cavity Cancer AJCC v6 and v7",
+     "Stage IVB Oropharyngeal Carcinoma AJCC v7",
+     "Metastatic or Locally Unresectable Solid Tumor"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Houston",
+      "country": "United States",
+      "facility": "M D Anderson Cancer Center",
+      "geoPoint": {
+       "lat": 29.76328,
+       "lon": -95.36327
+      },
+      "state": "Texas",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "The main goal of this phase of the study is to determine if objectively assessed Physical Activity (PA) levels in advanced-cancer patients are associated with health care provider (HCP)-assessed ECOG performance status and overall survival. The purpose is to advance the evidence-base for incorporating objective assessment of Physical Activity (PA) in the context of performance status assessment in advanced cancer patients."
+   },
+   "designModule": {
+    "phases": [
+     "NA"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of any stage I - IV colorectal cancer or recurrent colorectal cancer (Arm 1)\n* Able to speak, read, and write in English (Pre-pilot phase, Arms 1-4)\n* Able to provide informed consent (Pre-pilot phase, Arms 1-4, PCS study)\n* Lives in the Houston area (Harris county or a contiguous county) (Pre-pilot phase)\n* Eastern Cooperative Oncology Group (ECOG) status of 0 - 2, or self-reports being up and about more than 50% of waking hours and able to provide self-care (Arm 1)\n* Diagnosis of any of the following cancers: stage 1-4b oropharyngeal, hypopharyngeal, nasopharyngeal, salivary gland or oral cavity; stage 3-4b laryngeal; any unknown primary head and neck cancer with cervical metastasis that will be addressed with treatment to bilateral necks and mucosa; or other head and neck cancers medically approved by one of our Radiation Oncology collaborating medical doctors (MDs) (Arms 2 and 3)\n* History of any cancer, other than non-melanoma skin cancer (Arm 4)\n* Admitted to being a current smoker or recent quitter upon admission to MD Anderson Cancer Center (MDACC) (Arm 4)\n* Has a valid home address and functioning home telephone number (Arm 4)\n* Lives in the Houston or surrounding area, or resides in this same area during the time period that coincides with this study (Arms 1-4)\n* Patients who will undergo curative pancreatectomy for pancreatic adenocarcinoma, pancreatic neuroendocrine tumors, or pancreatic cysts (malignant or benign) (PCS study)\n* Fluent in English (PCS study)\n* Must have telephone access and agree to engage with research personnel using telephone (PCS study)\n* Diagnosis of a metastatic or locally unresectable solid tumor (TAPS study)\n* Fluent in English (TAPS study)\n* Age 18 years or older (TAPS study)\n* ECOG performance status score between 0-3 (TAPS study)\n\nExclusion Criteria:\n\n* Major surgery in the past 8 weeks (Arms 1 and 4)\n* Self-reports hypertension that is not being monitored by a physician and is not being managed with either medication, observation, or lifestyle change (Pre-pilot phase, Arms 1-3)\n* Overt cognitive difficulty demonstrated by not being clearly oriented to time or person or place (Arms 1-4)\n* Orthopedic, neurologic, or musculoskeletal disability that would interfere with the functional task of standing on a weight scale (Pre-pilot phase, Arm 2)\n* Not currently receiving radiation treatment for a cancer listed in the arm-specific inclusion criteria (Arms 2 and 3)\n* Zubrod performance status \\> 2, or self-reports either not being up and about more than 50% of waking hours or unable to provide self-care (Arms 2 and 3)\n* Currently receiving treatment for a cancer other than those listed in the arm-specific inclusion criteria (exception: the study does not exclude those receiving treatment for non-melanoma skin cancer) (Arms 2 and 3)\n* History of current oropharyngeal dysphagia unrelated to cancer diagnosis (e.g. dysphagia due to underlying neurogenic disorder) (Arm 3 only)\n* Active substance use disorder (diagnosed or strongly suspected) (Arm 4)\n* Currently enrolled in protocol 2014-0712 (PCS study)\n* No home access to internet (PCS study)\n* No home WiFi connection (PCS study)\n* During clinician's pre-surgical evaluation, presents with high risk for non-therapeutic resection related to cancer diagnosis (PCS study)\n* Underlying unstable cardiac or pulmonary disease or symptomatic cardiac disease (New York Heart Association functional class III or IV) (PCS study)\n* Recent fracture or acute musculoskeletal injury that precludes the ability to fully bear weight on all 4 limbs in order to participate in an exercise intervention (PCS study)\n* Poorly-controlled pain with a self-reported pain score of 7/10 at the time of enrollment (PCS study)\n* Myopathic or rheumatologic disease that impacts physical function (PCS study)\n* Has a pacemaker or other internal medical device, or reports being pregnant (PCS study)\n* Currently enrolled in protocol 2017-0198 (PCS study)\n* Demonstration of overt cognitive difficulty as demonstrated by not being clearly oriented to time or person or place (TAPS study)",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Association Between Health Care Provider (HCP)-Assessed ECOG Performance Status (PS) and Overall Survival, and Objectively Measure of Physical Activity (PA) Levels in Advance-cancer Patients\"",
+    "nctId": "NCT01365169",
+    "officialTitle": "\"CYCORE: Cyberinfrastructure for Comparative Effectiveness Research - Feasibility Trial\""
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "M.D. Anderson Cancer Center"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-07-15"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D015179",
+      "term": "Colorectal Neoplasms"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D016031",
+      "term": "Liver Transplantation"
+     },
+     {
+      "id": "D006498",
+      "term": "Hepatectomy"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Liver transplantation and liver resection",
+      "type": "PROCEDURE"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Colorectal Cancer",
+     "Liver Metastasis"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Oslo",
+      "country": "Norway",
+      "facility": "Oslo University Hospital",
+      "geoPoint": {
+       "lat": 59.91273,
+       "lon": 10.74609
+      },
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "Colorectal liver metastases (CLM) are currently considered an absolute contraindication for liver transplantation (Lt) although Lt for other primary and secondary liver malignancies show excellent outcome in selected patients. Before 1995, several Lts for CLM were performed, but the outcome was poor (18% 5-year survival) and Lt for CLM was stopped. Since then, several advances have been achieved and survival following Lt has improved by almost 30%. Thus, a 5-year survival of about 50% following Lt for CLM could be anticipated.\n\nThe investigators have previously included 21 patients in a pilot study. All patients had advanced CLM at the time of Lt. Long term overall survival (OS) exceeds by far previously reported outcome for this patient group and is comparable or better than survival following repeat Lt for non-malignant diagnoses. Development of robust selection criteria may further improve the results.\n\nThe investigators will conduct a randomized controlled trial to explore whether liver transplantation in selected patients with liver metastases from CRC can obtain significant life extension and better health related quality of life compared to patients receiving surgical resection.\n\nThe investigators will also explore if patient selection according to nomo-grams for outcome of colorectal cancer can define a subgroup of patients with a 5 year survival of at least 50% or even cure from the disease."
+   },
+   "designModule": {
+    "phases": [
+     "NA"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically verified adenocarcinoma in colon or rectum.\n* No signs of extra hepatic metastatic disease or local recurrence according to PET/CT scan.\n* No signs of extra hepatic metastatic disease or local recurrence according to CT or MR (thorax/abdomen/pelvis) scan within 4 weeks prior to the faculty meeting at the transplant unit\n* No signs of local recurrence judged by colonoscopy / CT colography within 12 months prior to the faculty meeting at the transplant unit\n* Good performance status, ECOG 0 or 1.\n* Satisfactory blood tests Hb \\>10g/dl, neutrophiles \\>1.0 (after any G-CSF), TRC \\>75, Bilirubin\\<2 x upper normal level, ASAT,ALAT\\<5 x upper normal level, ,Creatinine \\<1.25 x upper normal level. Albumin above lower normal level.\n* Standard surgical procedure with adequate resection margins including circumferential resection margins (CRM) of at least ≥2mm for rectal cancer patients.\n* Signed informed consent and expected cooperation of the patients for the treatment and follow up must be obtained and documented according to GCP, and national/local regulations.\n* Received at least 3 cycles of chemotherapy (6 weeks of treatment), with no increase in size of the lesions according to RECIST-criteria\n\nAdditional inclusion criteria for patients included in part A:\n\n\\- Six or more liver metastases technically resectable\n\nAdditional inclusion criteria for patients included in part B:\n\n* Metachronous liver metastases (more than 12 months from diagnosis of CRC and/or end of adjuvant treatment)\n* Pathological classification of primary tumor as pN0 disease.\n* CEA\\<100 ng/ml at time of primary diagnosis as well as at time of diagnosis of metastatic disease.\n* Liver metastases not eligible for curative liver resection.\n* Before start of 1. line chemotherapy, no lesion should be larger than 10 cm and total number of lesions should be 20 or less.\n* At least 10% response (RECIST-criteria) on 1. line chemotherapy. Patients must be accepted for transplantation before progressive disease on 1. line chemotherapy.\n\nAdditional inclusion criteria for patients included in part C:\n\n* Liver metastases not eligible for curative liver resection.\n* Received 1.line treatment.\n* Before start of 2. or 3. line chemotherapy, no lesion should be larger than 10 cm and total number of lesions should be 20 or less.\n* At least 10% response (RECIST-criteria) on 2. or 3. line chemotherapy. Patients must be accepted for transplantation before progressive disease on 2. or 3. line chemotherapy.\n* Two years or more time span from the CRC diagnosis and date of being listed on the transplantation list.\n\nAdditional inclusion criteria for patients included in part Arm D:\n\nPatients with expected overall survival of 6-12 months without a liver transplant.\n\nThe patient might be included without further chemotherapy treatment. Patients may have resectable pulmonary lesions at time of inclusion in the present study.\n\nExclusion Criteria:\n\n* Weight loss \\>10% the last 6 months\n* Patient BMI \\> 30\n* Other malignancies\n* Prior extra hepatic metastatic disease or local relapse.\n* Patients who have not received standard pre-operative, per-operative or post-operative treatment for the primary CRC.\n* Palliative resection of primary CRC tumor.\n* Previous randomization in this trial.\n* Any reason why, in the opinion of the investigator, the patient should not participate.",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Liver Transplantation and Colorectal Cancer",
+    "nctId": "NCT01479608",
+    "officialTitle": "A Randomized Controlled Clinical Trial to Evaluate the Benefit and Efficacy of Liver Transplantation as Treatment for Selected Patients With Liver Metastases From ColoRectal Carcinoma"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Oslo University Hospital"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2024-02-07"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D019584",
+      "term": "Hot Flashes"
+     },
+     {
+      "id": "D001943",
+      "term": "Breast Neoplasms"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D000069464",
+      "term": "Solifenacin Succinate"
+     },
+     {
+      "id": "D003000",
+      "term": "Clonidine"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "solifenacin",
+      "type": "DRUG"
+     },
+     {
+      "name": "Clonidine",
+      "type": "DRUG"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Hot Flashes",
+     "Breast Cancer"
+    ],
+    "keywords": [
+     "hot flashes",
+     "breast cancer",
+     "aromatase inhibitors",
+     "solifenacin",
+     "clonidine",
+     "quality of life"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Little Rock",
+      "country": "United States",
+      "facility": "Winthrop P. Rockefeller Cancer Institute, University of Arkansas for Medical Sciences",
+      "geoPoint": {
+       "lat": 34.74648,
+       "lon": -92.28959
+      },
+      "state": "Arkansas",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "Hot flashes present a considerable problem for many breast cancer patients; these symptoms may be intensified by hormonal therapies, such as aromatase inhibitors or tamoxifen. This study examines the value of solifenacin (a muscarinic acetylcholine receptor antagonist) in reducing hot flashes, compared with clonidine (a medication often used for treating hot flashes)."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Women with a history of invasive breast cancer or DCIS\n* Currently taking aromatase inhibitors or tamoxifen\n* Not receiving hormone replacement therapy for minimum of one month\n* Age 18 years or older\n* Self-reported hot flashes at least fourteen times per week\n* Self-reported hot flashes for at least one month\n* If receiving non-tricyclic antidepressants (venlafaxine, paroxetine, citalopram, sertraline, etc.) or gabapentin, no change in regimen in past 4 weeks.\n\nExclusion Criteria:\n\n* Receiving any other treatment for hot flashes within the past month, including estrogens, progestins, androgens, or gabapentin.\n* Current use of clonidine or solifenacin. (If patients have been off of these for one month, then they are eligible)\n* History of severe renal or moderate or severe hepatic impairment, as indicated by physical exam and medical record\n* Concurrent or planned chemotherapy or radiotherapy (within next 3 months)\n* Currently receiving tricyclic antidepressants, monoamine oxidase inhibitors, barbiturates, pimozide.\n* Currently using CYP3A4 inducers (i.e., aminoglutethimide, carbamazepine, dexamethasone, efavirenz, ethosuximide, griseofulvin, modafinil, nafcillin, nevirapine, oxcarbazepine, phenobarbital, phenylbutazone, phenytoin, primidone, rifabutin, rifampin, rifapentine, St. John's Wort, sulfadimidine, sulfinpyrazone, troglitazone) or potent CYP3A4 inhibitors (i.e., chloramphenicol, clarithromycin, erythromycin, imatinib mesylate, indinavir sulfate, itraconazole, ketoconazole, nefazoldone, nelfinavir mesylate, ritonavir, telithromycin, troleandomycin).\n* Uncontrolled or poorly controlled narrow-angle glaucoma, urinary retention, gastric retention (evaluated from history \\& physical exam and medical record)\n* Hypotension or uncontrolled hypertension (160/95 \\> BP \\< 100/60)\n* Severe coronary insufficiency, conduction disturbances, recent myocardial infarction (within past 3 months), cerebrovascular disease, syncope (evaluated from history \\& physical and medical record)\n* History of allergy or adverse reactions to clonidine or solifenacin\n* ECOG status \\> 2 (in bed more than 50% of day)",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "FEMALE",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Solifenacin Compared to Clonidine for Reducing Hot Flashes Among Breast Cancer Patients",
+    "nctId": "NCT01530373",
+    "officialTitle": "A Phase II Randomized Study of Solifenacin Compared to Clonidine for Reducing Hot Flashes Among Breast Cancer Patients Receiving Adjuvant Hormonal Therapy"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "University of Arkansas"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-03-05"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D002289",
+      "term": "Carcinoma, Non-Small-Cell Lung"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "C558660",
+      "term": "cabozantinib"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Cabozantinib",
+      "type": "DRUG"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Non-Small Cell Lung Cancer"
+    ],
+    "keywords": [
+     "Lung",
+     "XL184 (CABOZANTINIB)",
+     "KIF5B/RET Positive",
+     "RET Fusion Positive",
+     "12-097",
+     "Genotypes: ROS1 or NTRK Fusions or Increased MET or AXL Activity"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Basking Ridge",
+      "country": "United States",
+      "facility": "Memorial Sloan Kettering Basking Ridge",
+      "geoPoint": {
+       "lat": 40.70621,
+       "lon": -74.54932
+      },
+      "state": "New Jersey",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "Middletown",
+      "country": "United States",
+      "facility": "Memorial Sloan Kettering Monmouth",
+      "geoPoint": {
+       "lat": 40.39428,
+       "lon": -74.11709
+      },
+      "state": "New Jersey",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "Montvale",
+      "country": "United States",
+      "facility": "Memorial Sloan Kettering Bergen",
+      "geoPoint": {
+       "lat": 41.04676,
+       "lon": -74.02292
+      },
+      "state": "New Jersey",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "The purpose of this phase II study is to find out what effects cabozantinib (XL184) has, good and/or bad, in patients whose tumors one of the following gene changes RET, ROS1, or NTRK fusion, or increased MET or AXL activity.\n\nA phase II study looks at how effective a medication is at treating a specific type of cancer and collects information on the side effects of the study treatment.\n\nRET, ROS1, or NTRK fusion or increased MET or AXL activity gene leads to lung cancer cell growth. Cabozantinib is an oral medicine that inhibits of RET, ROS1, NTRK, MET, and AXL. In addition, this drug interferes with other cell pathways that also cause cancer cells to grow, form new blood vessels, and spread to other organs of the body. The goal of using cabozantinib is to shrink the cancer and to prevent it from growing\n\nCabozantinib has been studied and shown to cause cancer shrinkage in other cancers such as medullary thyroid cancer and prostate cancer. We thus have a good idea of what side-effects it causes and can anticipate them."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\nA subject must fully meet all of the following criteria to be eligible for the study:\n\n1. The subject has a pathologic diagnosis of non-small cell lung carcinoma that is metastatic or unresectable.\n2. Documented presence:\n\n   1. Group A: KIF5B/RET or related variant RET fusions.\n   2. Group B: any of the following aberrations\n\n      ii. NTRK fusion iii. MET overexpression, amplification, or mutation iv. AXL overexpression, amplification, or mutation\n   3. Group C: ROS1 fusion\n   4. GROUP D: RET-fusion post-progression on selective RET inhibitor\n3. The subject is ≥ 18 years old on the day of consent.\n4. Measurable Disease by RECIST1.1\n5. The subject has a Karnofsky performance status of \\> 70%.\n6. The subject has organ and marrow function and laboratory values as follows:\n\n   1. Absolute neutrophil count (ANC) ≥ 1500/mm3 without colony stimulating factor support\n   2. Platelets ≥ 100,000/mm3 Hemoglobin ≥ 9 g/dL\n   3. Bilirubin ≤ 1.5 × the upper limit of normal (ULN). For subjects with known Gilbert's . disease, bilirubin ≤ 3.0 mg/dL\n   4. Serum creatinine ≤ 1.5 × ULN or creatinine clearance (CrCl) ≥ 30 mL/min. For creatinine clearance estimation, the Cockcroft and Gault equation should be used:\n\n      Male: CrCl (mL/min) = (140 - age) × wt (kg) / (serum creatinine × 72) Female:\n\n      Multiply above result by 0.85\n   5. Alanine aminotransferase (ALT) and aspartate aminotransferase (AST)\n\n      ≤ 3.0 × ULN if no liver involvement, or ≤ 5 × ULN with liver involvement\n   6. Urine protein/creatinine ratio (UPCR) ≤ 1 mg/mg (113.2 mg/mmol) creatinine or 24-hr urine protein of \\< 1 g\n   7. Serum phosphorus, magnesium, and potassium ≥ LLN after adequate supplementation if necessary\n   8. The subject is capable of understanding and complying with the protocol requirements and has signed the informed consent document. Sexually active subjects (men and women) must agree to use medically accepted barrier methods of contraception (eg, male or female condom) during the course of the study and for 4 months after the last dose of study drug(s), even if oral contraceptives are also used. All subjects of reproductive potential must agree to use both a barrier method and a second method of birth control. Women of childbearing potential must have a negative pregnancy test at screening.\n   9. Women of childbearing potential include women who have experienced menarche and who have not undergone successful surgical sterilization (hysterectomy, bilateral tubal ligation, or bilateral oophorectomy) or are not postmenopausal.\n   10. Postmenopause is defined as amenorrhea ≥ 12 consecutive months. Note:\n\nwomen who have been amenorrheic for 12 or more months are still considered to be of childbearing potential if the amenorrhea is possibly due to prior chemotherapy, antiestrogens, ovarian suppression or any other reversible reason.\n\nExclusion Criteria:\n\n1. Any type of systemic anticancer agent (including investigational) within 3 weeks of first dose of study treatment, or within 5 half-lives of the agent whichever is shorter. Subjects on LHRH or GnRH agonists may be maintained on these agents.\n2. Prior treatment with cabozantinib\n3. Radiation therapy for bone or brain metastasis within 2 weeks, any other external radiation therapy within 4 weeks of first dose of study drug. Systemic treatment with radionuclides within 4weeks. Subjects with clinically relevant ongoing complications from prior radiation therapy are not eligible.\n4. The subject has not recovered to baseline or CTCAE ≤ Grade 1 from toxicity due to all prior therapies except alopecia and other non-clinically significant AEs.\n5. Known uncontrolled symptomatic brain metastases or cranial epidural disease; subjects previously treated and on stable dose of corticosteroids and/or anticonvulsants for \\>10 days, or not requiring such medications, are eligible. Baseline brain scans are not required to confirm eligibility.\n\n   Radiation therapy for bone or brain metastases within 2 weeks before first dose of study drug; or any other external radiation therapy or systemic treatment with radionuclides within 4 weeks before first dose of study drug. Subjects with clinically relevant ongoing complications from prior radiation therapy are not eligible\n6. The subject requires concomitant treatment, in therapeutic doses, unless deemed clinically unsafe to discontinue, with anticoagulants such as warfarin or warfarin-related agents, unfractionated heparin, thrombin or Factor Xa inhibitors, or antiplatelet agents (eg, clopidogrel). Low dose aspirin (≤ 100 mg/day), low-dose warfarin (≤ 1 mg/day) are permitted. Both prophylactic and/or treatment dose low molecular weight (fractionated) heparin (LMWH) are permitted and are the preferred agents to administer.\n7. The subject has experienced any of the following within 3 months before the first dose of study treatment:\n\n   * clinically-significant hematemesis or gastrointestinal bleeding\n   * Clinically-significant hemoptysis of ≥ 0.5 teaspoon (2.5ml) of red blood c. any other signs indicative of pulmonary hemorrhage\n8. The subject has radiographic evidence of cavitating pulmonary lesion(s)\n9. The subject has tumor in contact with invading major blood vessels\n10. The subject has any evidence of an endotracheal or endobronchial tumor within 28 days before the first dose of cabozantinib.\n11. The subject has uncontrolled, significant intercurrent or recent illness including, but not limited to, the following conditions:\n\n    * Cardiovascular disorders including Congestive heart failure (CHF): New York Heart Association (NYHA) Class III (moderate) or Class IV (severe) at the time of screening\n\n      * Concurrent uncontrolled hypertension defined as sustained BP ≥ 150 mm Hg systolic, or ≥ 90 mm Hg diastolic despite optimal antihypertensive treatment (Note: If there is any BP measurement that is performed within the screening period that is \\< 150 mm Hg systolic and \\<90 mm Hg diastolic, then BP does not meet definition of sustained.)\n\n        \\---- Any congenital history of long QT syndrome.\n      * Any of the following within 6 months before the first dose of study treatment:\n\n        * unstable angina pectoris\n        * clinically-significant cardiac arrhythmias\n        * stroke (including TIA, or other ischemic event) myocardial infarction\n        * thromboembolic event requiring therapeutic anticoagulation except if anticoagulation is as stipulated in Exclusion Criterium #6. (Note: subjects with a venous filter (e.g. vena cava filter) are not eligible for this study)\n    * Gastrointestinal disorders particularly those associated with a high risk of perforation or fistula formation including:\n\n      * Any of the following within 28 days before the first dose of study treatmentF\n\n        * intra-abdominal tumor/metastases invading GI mucosa (malignant abdominal ascites does not constitute mucosal invasion)\n        * active peptic ulcer disease,\n        * inflammatory bowel disease (including ulcerative colitis and Crohn's disease), diverticulitis, cholecystitis, symptomatic cholangitis or appendicitis\n        * malabsorption syndrome\n      * Any of the following within 6 months before the first dose of study treatment:\n\n        * history of abdominal fistula\n        * gastrointestinal perforation\n        * bowel obstruction or gastric outlet obstruction\n        * intra-abdominal abscess. Note: Complete resolution of an intra-abdominal abscess must be confirmed prior to initiating treatment with cabozantinib even if the abscess occurred more that 6 months ago. GI surgery (particularly when associated with delayed or incomplete healing) within 28 days. Note: Complete healing following abdominal surgery must be confirmed prior to initiating treatment with cabozantinib even if surgery occurred more that 28 days ago.\n    * Other disorders associated with a high risk of fistula formation including PEG tube placement within 3 months before the first dose of study therapy or concurrent evidence of intraluminal tumor involving the trachea and esophagus.\n    * Other clinically significant disorders such as:\n\n      * active infection requiring systemic treatment within 28 days before the first dose of study treatment\n      * serious non-healing wound/ulcer/bone fracture within 28 days before the first dose of study treatment\n      * history of organ transplant\n      * concurrent uncompensated hypothyroidism or thyroid dysfunction within 7 days before the first dose of study treatment\n      * Major surgery (eg, thoracotomy, removal or biopsy of brain metastasis) within 3 months before Week 1 Day 1. Complete wound healing from major surgery must have occurred 1 month before Week 1 Day 1 and from minor surgery (eg, simple excision, tooth extraction) at least 10 days before Week 1 Day 1. Subjects with clinically relevant ongoing complications from prior surgery are not eligible.\n      * history of major surgery as follows:\n12. The subject is unable to swallow tablets\n13. The subject has a corrected QT interval calculated by the Fridericia formula (QTcF) \\> 500 ms 14 days before Week 1 Day 1\n14. The subject is pregnant or breastfeeding.\n15. The subject has a previously identified allergy or hypersensitivity to components of the study treatment formulation.\n16. The subject is unable or unwilling to abide by the study protocol or cooperate fully with the investigator or designee.\n17. Uncontrolled concurrent malignancy that would limit assessment of efficacy of cabozantinib.",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Cabozantinib in Patients With RET Fusion-Positive Advanced Non-Small Cell Lung Cancer and Those With Other Genotypes: ROS1 or NTRK Fusions or Increased MET or AXL Activity",
+    "nctId": "NCT01639508",
+    "officialTitle": "A Phase II Study of Cabozantinib in Patients With RET Fusion-Positive Advanced Non-Small Cell Lung Cancer and Those With Other Genotypes: ROS1 or NTRK Fusions or Increased MET or AXL Activity"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Memorial Sloan Kettering Cancer Center"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-10-30"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D002289",
+      "term": "Carcinoma, Non-Small-Cell Lung"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D014612",
+      "term": "Vaccines"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Vaccine + PolyICLC",
+      "type": "BIOLOGICAL"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Non-small Cell Lung Cancer (NSCLC)"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Pittsburgh",
+      "country": "United States",
+      "facility": "UPMC Hillman Cancer Center",
+      "geoPoint": {
+       "lat": 40.44062,
+       "lon": -79.99589
+      },
+      "state": "Pennsylvania",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "All subjects will receive the vaccine subcutaneously every 3 weeks x 3 with optional yearly booster vaccines up to and including 10 years post last vaccine for those patients who are confirmed responders to the vaccine . The rationale for using Poly-ICLC as an adjuvant are two ongoing trials at University of Pittsburgh Cancer Institute (UPCI) of the MUC1 100mer peptide vaccine - one as a therapeutic vaccine in subjects with metastatic castrate resistant prostate cancer and the other in subjects with advanced colonic adenomas at risk for developing colon cancer. The same formulation, MUC1 100mer peptide admixed with Poly-ICLC, is used in both trials. There has been no toxicity observed and the vaccine is highly immunogenic in early disease. In the proposed NSCLC trial the anti-MUC1 immune response will be thoroughly characterized."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Subjects must have histologically or cytologically confirmed non-small cell lung cancer (NSCLC) or neuroendocrine carcinoid tumor\n* All subjects must have one of the following stages: Stage IA(T1NO); IB (T2NO), II \\& IIIA (N2 negative); IIIA (N2+), IIIB (N3+)\n* Patients must have stable disease at the time of enrollment\n* Women and men at least 18 years of age\n* ECOG performance status 0-1(Appendix A)\n* Subjects must be within 4 to 24 weeks of standard of care treatment for their particular stage of disease\n* Subjects must have acceptable organ and marrow function as defined below:\n\n  * Leukocytes \\> 3,000/µL\n  * Absolute Neutrophils \\> 1,500/µL\n  * Hemoglobin \\> 10 g/dL\n  * Platelets \\> 100,000/µL\n  * Total Bilirubin within normal institutional limits\n  * Creatinine within normal institutional limits OR\n  * Creatinine clearance \\> 60 mL/min/1.73 m2 for subjects with above normal AST and ALT with alkaline phosphatase within \\< 1.5 times upper limit of normal\n* The effects of a MUC1vaccine on the developing human fetus at the recommended therapeutic dose are unknown. For this reason, men and women of childbearing potential must be willing to use effective contraception (hormonal barrier method of birth control; abstinence) while on study treatment and for at least 3 months thereafter. Should a woman become pregnant or suspect she is pregnant while participating in this study, she should inform her treating physician immediately\n\nExclusion Criteria:\n\n* Subjects may not be receiving any other investigational agents\n\n  \\- No history of prior malignancy, except for non-melanoma skin cancer\n* Any positive ANA titer above 1:160, even in an asymptomatic individual. Note:\n\nWeakly positive ANA defined as ANA titers up to 1:160 maximum (≤ 1:160) will be acceptable in an asymptomatic individual who is otherwise eligible for the study.\n\n* Known Hepatitis B on immunomodulators (i.e. interferon)\n* Known Hepatitis C on immunomodulators (i.e. interferon)\n* No prior vaccine therapy\n* Patients may not be receiving any steroids or other anti-immune therapy at the time of registration.\n* Subjects must not be more than 24 weeks from standard of care treatment for their particular stage of disease\n* Subjects must not have post-obstructive pneumonia or other serious infection at the time of registration or other serious underlying medical condition that would impair the ability of the subjects to receive protocol treatment\n* Prior resection of lung cancer is allowed, if at least five years have elapsed between previous resection and registration\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Pregnant women are excluded from this study. Women of childbearing potential must have a negative pregnancy test\n* Subjects with immune deficiency are not expected to respond to the vaccine. Therefore, known HIV-positive patients are excluded from the study\n* Subjects with a history of known autoimmune disease are excluded from this study",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Study of the Immune Response of MUC1 (Mucin1) Peptide Vaccine for Non-small Cell Lung Cancer",
+    "nctId": "NCT01720836",
+    "officialTitle": "Study of the Immunogenicity of the MUC1 Peptide - Poly-ICLC (Polyinosinic-polycytidylic Acid Stabilized With Polylysine and Carboxymethylcellulose) OR HILTONOL™ Adjuvant Vaccine in Patients With Localized and Locally Advanced Non-Small Cell Lung Cancer"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Olivera Finn"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-10-26"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D001943",
+      "term": "Breast Neoplasms"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Proton Radiotherapy",
+      "type": "RADIATION"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Breast Cancer",
+     "Breast Neoplasm",
+     "Breast Tumor",
+     "Cancer of the Breast"
+    ],
+    "keywords": [
+     "Breast Cancer",
+     "Proton",
+     "Radiation"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Scottsdale",
+      "country": "United States",
+      "facility": "Mayo Clinic",
+      "geoPoint": {
+       "lat": 33.50921,
+       "lon": -111.89903
+      },
+      "state": "Arizona",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "San Diego",
+      "country": "United States",
+      "facility": "California Protons Cancer Therapy Center",
+      "geoPoint": {
+       "lat": 32.71571,
+       "lon": -117.16472
+      },
+      "state": "California",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "Warrenville",
+      "country": "United States",
+      "facility": "Northwestern Medicine Chicago Proton Center",
+      "geoPoint": {
+       "lat": 41.81781,
+       "lon": -88.1734
+      },
+      "state": "Illinois",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "The purpose of this research study is to compare the effects (good and bad) on women and their cancer using proton radiation therapy.\n\nThis study is being done to see if proton radiation therapy will prove to be beneficial for women with early stage breast cancer. A clinical study is necessary to compare the results (good or bad) of proton radiation therapy."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Must sign study-specific, IRB approved informed consent form prior to study entry. Note consent by legally authorized representative is not allowed for this trial.\n* Must be female.\n* Must be \\> = 50 years of age.\n* Must have a life expectancy of at least 5 years based on age and co-morbidities.\n* Must have pathology proven invasive ductal carcinoma (lobular is not allowed) and/or ductal carcinoma in situ (DCIS).\n* One of the following criteria must be met: (a) Tumors that are microscopically multifocal must be 3.0 cm or less in total aggregate size and encompassed within a single scar (b) Patient does not have microscopically multifocal tumor.\n* For tumors that are invasive, if in the presence of extensive intraductal component (EIC), the entire pathologic tumor size (including both the intraductal and invasive component) must be 3.0 cm or less.\n* Must be Stage 0, I, II (Tis, T1, or T2, N0, M0 per AJCC criteria 7th and/or 8th Ed.). If stage II, the tumor size must be \\< = 3.0 cm. A patient with invasive histology must have nodal stage pN0 by H\\&E stains on sentinel node biopsy or axillary lymph node dissection.\n* Must have ER positive disease with ER/PR report available.\n* For tumors that are invasive, HER2 must be performed (positive or negative is acceptable).\n* Must have a lumpectomy performed, with documented negative surgical margins by 0.2 cm or more. If re-excision results in negative surgical margins 0.2 cm or more, patient is eligible.\n* If image guidance with daily cone beam CT with direct physician visual assessment is used for treatment positioning, the presence of markers or clips in the surgical bed is recommended but not required. If cone beam CT imaging will NOT be used for image guidance, then the patient must be prepared to have 2 fiducial markers minimum, 3 preferred, placed prior to treatment (if not previously done).\n\n  * If markers or clips were placed at the time of surgery, patient must be able to start treatment within 12 weeks after lumpectomy or re-excision for adequate margins.\n  * If markers were not placed at the time of surgery and are needed, patient must have markers placed within 6 weeks after surgery.\n  * If systemic chemotherapy was given, patient must have had clips or markers placed at the time of surgery (if they are needed) and patient must have simulation scans within 6 weeks of the completion of the chemotherapy.\n* Must be able to start treatment within 12 weeks of surgery or 8 weeks of finalization of chemotherapy.\n\nExclusion Criteria:\n\n* Previous history of ipsilateral invasive breast cancer or DCIS.\n* Any clinical or radiographically suspicious nodes, unless biopsy proven benign.\n* Non-epithelial malignancies such as sarcoma or lymphoma.\n* Suspicious residual microcalcifications on mammography of either breast, unless negative for malignancy on pathology.\n* Multicentric or bilateral disease unless biopsy of the clinical abnormalities are performed and result is negative.\n* Lymphovascular space invasion (LVSI) on pathology specimen.\n* Any previously treated breast carcinoma or synchronous breast carcinoma in ipsilateral breast.\n* Prior radiation therapy to the ipsilateral breast or thorax.\n* Paget's disease of the nipple.\n* Histologic examination showing invasive lobular histology.\n* Skin involvement.\n* Breasts technically unsatisfactory for radiation treatment upon the discretion of the treating physician.\n* Significant infection or other co-existing medical condition that would preclude protocol therapy such as pregnancy, HIV/AIDS or collagen vascular diseases specifically systemic lupus erythematosus, scleroderma, or dermatomyositis.\n* Known BRCA 1 or BRCA 2 mutation.\n* Pregnant or lactating.",
+    "healthyVolunteers": false,
+    "minimumAge": "50 Years",
+    "sex": "FEMALE",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Phase II Protocol of Proton Therapy for Partial Breast Irradiation in Early Stage Breast Cancer",
+    "nctId": "NCT01766297",
+    "officialTitle": "Phase II Protocol of Proton Therapy for Partial Breast Irradiation in Early Stage Breast Cancer"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "NETWORK",
+     "name": "Proton Collaborative Group"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-09-29"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D002289",
+      "term": "Carcinoma, Non-Small-Cell Lung"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D016634",
+      "term": "Radiosurgery"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Stereotactic Radiation",
+      "type": "RADIATION"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Non-small Cell Lung Cancer",
+     "Metastasis From Other Cancers"
+    ],
+    "keywords": [
+     "Non-small Cell Lung Cancer",
+     "Stereotactic radiation for Lung Cancer",
+     "Cone beam CT for Lung Cancer",
+     "PET/CT for Lung Cancer"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Toronto",
+      "country": "Canada",
+      "facility": "Princess Margaret Hospital, University Health Network",
+      "geoPoint": {
+       "lat": 43.65333,
+       "lon": -79.38389
+      },
+      "state": "Ontario",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "The purpose of this institutional protocol is to offer SBRT to selected patients in a controlled environment to refine treatment techniques (including dose/fractionation schedules) and standardize follow-up. SBRT has been in clinical use for over a decade in some institutions and the available data suggest that it can be used safely and with good results. This study will see how effective Stereotactic Body Radiation Therapy is for treating tumours in the lung and how often people have side effects. Radiation therapy is usually given once a day, often for a few weeks. In this study, study participants will receive high doses of radiation treatment to tumours in the lung for 3 to 10 treatment sessions over a total of about 1 to 2 weeks.\n\nSeveral reports indicate that this therapy might shrink tumours and control the cancer for extended periods of time. Although specialists started to treat patients with SBRT over 10 years ago, it is still used in relatively few cancer centres."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological confirmation of malignancy, unless the risks of biopsy are unacceptable and the lesion has grown on serial CT scan and/or is PET positive.\n* Eligible patients must have staging studies (e.g. chest radiograph, CT scan, MRI/CT Brain/Bone Scan) identifying them as:\n* patients with stage I or II, non-metastatic NSCLC (T1, N0, M0; T2, N0, M0; or T3, N0, M0 chest wall primary tumors only)\n* patients with a non-lung primary that is controlled and which has metastasized to the lungs alone, in whom potentially curative surgery would otherwise be an option (e.g. colorectal, breast, sarcoma…etc)\n* the subset of patients with limited (low) volume metastatic NSCLC or other primary site tumors whom it is felt may derive benefit from highdose SBRT treatment to the primary or metastatic lung tumor. And in whom other sites of metastatic disease are being treated with the desire to achieve long term control. Lesions must meet size criteria in 4.1.2.1\n* Patients who have potentially resectable disease should be considered medically inoperable, or else in the judgement of the thoracic surgeon and lung team, surgery is not considered the preferred management option\n* Early stage lung cancer: ≤3 parenchymal lung lesions, Metastatic disease to lungs: ≤5 parenchymal lung lesions\n* Patients with early stage primary NSCLC should have hilar or mediastinal lymph nodes that are considered N0 on clinico-radiological grounds (i.e. no clinico-radiological evidence of lymph node spread)\n* In patients with early stage primary NSCLC and a co-existing malignancy, the co-existing malignancy must have an expected prognosis better than primary lung lesion\n* Adequate lung function to tolerate the planned stereotactic radiation\n* Previous conventional RT to mediastinum/lung allowed as long as SBRT is not expected to have a high probability of impairing lung function\n* Must be ≥ 18 years of age\n* Zubrod performance status must be between 0 and 3\n* Women of child bearing potential and male participants must use an effective contraceptive method\n* Willing and able to give informed consent\n\nExclusion Criteria:\n\n* Patients with active systemic, pulmonary or pericardial infection\n* No concurrent systemic therapy (chemotherapy, immunotherapy or biological therapy), apart from hormone therapy, is allowed\n* History of active auto-immune diseases, including systemic lupus erythematous, rheumatoid arthritis, C.R.E.S.T., systemic sclerosis,scleroderma\n* Potential candidate for concurrent chemo-radiation therapy\n* Patient enrollment on other studies may be permissible. This will depend on patient and study characteristics.",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Stereotactic Radiotherapy (SBRT) of Lung Metastasis",
+    "nctId": "NCT01803542",
+    "officialTitle": "Lung Stereotactic Radiation Therapy for Patients With Non-small Cell Lung Cancer and Other Cancers"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "University Health Network, Toronto"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-03-06"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D008175",
+      "term": "Lung Neoplasms"
+     },
+     {
+      "id": "D001943",
+      "term": "Breast Neoplasms"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D001800",
+      "term": "Blood Specimen Collection"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "blood sampling",
+      "type": "PROCEDURE"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Breast Cancer Nos Metastatic Recurrent",
+     "Early Lung Cancer"
+    ],
+    "keywords": [
+     "cancer toxicities",
+     "cohort",
+     "breast cancer",
+     "early lung cancer"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Villejuif",
+      "country": "France",
+      "facility": "Gustave roussy",
+      "geoPoint": {
+       "lat": 48.7939,
+       "lon": 2.35992
+      },
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "The aims of the cohort will be to quantify impact of cancer treatments toxicities , and to generate predictors of chronic toxicity in patients with non-metastatic cancer. Study of the original cohort will be focused on localized breast cancer patients, other localisation in non-metastatic setting will be explored furtherwise, fist of all in lung cancer.\n\nThe project will include four specific aims :\n\n1. To develop a database of chronic treatment related toxicity in a cohort of 14750 women with stage I-III breast cancer (= non metastatic), whatever these treatments are (surgery; radiation therapy; chemotherapy …)\n2. To describe incidence, clinical presentation, and outcome of chronic toxicities.\n3. To describe the psychological, the social and the economic impacts of chronic toxicities.\n4. To generate predictors for chronic toxicities in order to prevent them, based upon biological criteria.\n\nThe expected impact of these toxicities, when identified, will be to improve quality of life and to decrease health cost, by the early identification of patients at high risk of toxicity. Such early identification could lead to prevent toxic effect by: a. developing prevention strategies, b. substituting toxic treatment by a non (less) toxic one.\n\nAlso, such cohort will offer a quantification of the impact of treatment toxicity, that could be further used to quantify medical usefulness of strategies that aim at decreasing treatment toxicities (implementation of predictive biomarker for resistance, cytotoxic-free regimen etc…)"
+   },
+   "designModule": {
+    "phases": [
+     "NA"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "CANTO - Breast\n\nInclusion Criteria:\n\n* Women,\n* Aged 18 years and over,\n* With an invasive breast cancer diagnosed by cytology or histology,\n* No clinical evidence of metastasis at the time of inclusion,\n* Untreated including scored for breast cancer surgery in progress,\n* Patient receiving a social security system,\n* Patient mastering the French language,\n* Free and informed consent for additional biological samples, different questionnaires and collecting information on resource usage.\n* (Since february 2022) Patient :\n\n  1. Age \\< 45 years at diagnostic\n  2. Or CT2-3, cN0-3, HER2+(RH+or RH-) or RH-HER2-\n  3. Or Eligible to Pembrozilumab, Olaparib, TDM1, Abemaciclib or Ribociclib\n\nExclusion Criteria:\n\n* Metastatic breast cancer,\n* Local recurrence of breast cancer,\n* History of cancer within 5 years prior to entry into the trial other than basal cell skin or carcinoma in situ of the cervix,\n* Already received treatment for breast cancer ongoing,\n* Blood transfusion performed for less than six months,\n* Persons deprived of liberty or under supervision (including guardianship).\n\nCANTO - Lung\n\nInclusion Criteria:\n\n* Aged 18 years and over, Having lung cancer diagnosed by cytology or histology or suspected cancer of the lung,\n* Tumor cTX to cT4, cN0-3,\n* No clinical evidence of metastasis at the time of inclusion (patients with metastases on extension assessment within 6 months following diagnosis will be removed from the study),\n* Eligible for curative treatment by surgery or radiotherapy \\* (note patients treated with exclusive chemotherapy, exclusive radiotherapy or exclusive stereotactic radiotherapy will be out of study)\n* Lack of treatment received for current lung cancer, including surgical treatment\n* Patient benefiting from a social protection scheme,\n* Patient mastering the French language,\n* Free and informed consent for additional biological samples, the different questionnaires and the collection of information on resource consumption.\n\nExclusion Criteria:\n\n* Metastatic lung cancer,\n* Local relapse of lung cancer,\n* History of cancer within 3 years prior to study entry other than basal cell cutaneous or epithelioma in situ of the cervix,\n* Treatment already received for current lung cancer,\n* Blood transfusion carried out less than 6 months ago,\n* Persons deprived of liberty or under guardianship (including curatorship).",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "FEMALE",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Chronic Toxicities Related to Treatment in Patients With Localized Cancer",
+    "nctId": "NCT01993498",
+    "officialTitle": "A Prospective Cohort to Investigate Survivorship Issues in Patients With Early Cancer"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "UNICANCER"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2024-10-18"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D002294",
+      "term": "Carcinoma, Squamous Cell"
+     },
+     {
+      "id": "D018196",
+      "term": "Carcinoma, Adenosquamous"
+     },
+     {
+      "id": "D000230",
+      "term": "Adenocarcinoma"
+     },
+     {
+      "id": "D009362",
+      "term": "Neoplasm Metastasis"
+     },
+     {
+      "id": "D002289",
+      "term": "Carcinoma, Non-Small-Cell Lung"
+     },
+     {
+      "id": "D008175",
+      "term": "Lung Neoplasms"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "C082598",
+      "term": "aldesleukin"
+     },
+     {
+      "id": "C024352",
+      "term": "fludarabine"
+     },
+     {
+      "id": "D003520",
+      "term": "Cyclophosphamide"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Aldesleukin",
+      "type": "DRUG"
+     },
+     {
+      "name": "Fludarabine",
+      "type": "DRUG"
+     },
+     {
+      "name": "Cyclophosphamide",
+      "type": "DRUG"
+     },
+     {
+      "name": "Young TIL",
+      "type": "BIOLOGICAL"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Advanced Non-Small Cell Lung Cancer",
+     "Squamous Cell Carcinoma",
+     "Advanced NSCLC",
+     "Adenosquamous Carcinoma",
+     "Adenocarcinoma"
+    ],
+    "keywords": [
+     "Metastatic",
+     "Non-Small Cell Lung Cancer",
+     "NSCLC",
+     "Lung Cancer"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Bethesda",
+      "country": "United States",
+      "facility": "National Institutes of Health Clinical Center",
+      "geoPoint": {
+       "lat": 38.98067,
+       "lon": -77.10026
+      },
+      "state": "Maryland",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "Background:\n\nThe NCI Surgery Branch has developed an experimental therapy that involves taking white blood cells from patients' tumors, growing them in the laboratory in large numbers, and then giving the cells back to the patient. These cells are called Tumor Infiltrating Lymphocytes, or TIL and we have given this type of treatment to over 100 patients. In this study, we are selecting a specific subset of white blood cells from the tumor that we think are the most effective in fighting tumors and will use only these cells in making the tumor fighting cells.\n\nObjective:\n\nThe purpose of this study is to see if these specifically selected tumor fighting cells can cause non-small cell lung cancer (NSCLC) tumors to shrink and to see if this treatment is safe.\n\nEligibility:\n\n\\- Adults age 18-72 with NSCLC who have a tumor that can be safely removed.\n\nDesign:\n\n* Work up stage: Patients will be seen as an outpatient at the NIH clinical Center and undergo a history and physical examination, scans, x-rays, lab tests, and other tests as needed\n* Surgery: If the patients meet all of the requirements for the study they will undergo surgery to remove a tumor that can be used to grow the TIL product.\n* Leukapheresis: Patients may undergo leukapheresis to obtain additional white blood cells. {Leukapheresis is a common procedure, which removes only the white blood cells from the patient.}\n* Treatment: Once their cells have grown, the patients will be admitted to the hospital for the conditioning chemotherapy, the TIL cells and aldesleukin. They will stay in the hospital for about 4 weeks for the treatment.\n\nFollow up: Patients will return to the clinic for a physical exam, review of side effects, lab tests, and scans about every 1-3 months for the first year, and then every 6 months to 1 year as long as their tumors are shrinking. Follow up visits take up to 2 days."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "* INCLUSION CRITERIA:\n\n  1. Measurable metastatic (stage IV) or unresectable non-small cell lung cancer (including but not limited to squamous cell carcinoma, adenosquamous carcinoma, or adenocarcinomas) with at least one lesion that is resectable for TIL generation. (Note: neuroendocrine tumors are not eligible.)\n  2. Patients with 3 or fewer brain metastases that are less than 1 cm in diameter and asymptomatic are eligible. Lesions that have been treated with stereotactic radiosurgery must be clinically stable for 1 month after treatment for the patient to be eligible. Patients with surgically resected brain metastases are eligible.\n  3. All patients must have had at least one appropriate first line systemic therapy and progressed.\n  4. Clinical performance status of ECOG 0 or 1.\n  5. Age \\>= 18 years of age and \\<= 72 years of age.\n  6. Patients of both sexes must be willing to practice birth control from the time of enrollment on this study and for 12 months after the last dose of combined chemotherapy for individuals of childbearing potential (IOCBP) and for four months after treatment for individuals able to father a child.\n  7. Willing to sign a durable power of attorney\n  8. Able to understand and sign the Informed Consent Document\n\nI. Hematology:\n\n* Absolute neutrophil count \\> 1000/mm\\^3 without support of filgrastim\n* Normal WBC (\\>= 2500/mm\\^3).\n* Hemoglobin \\> 8.0 g/dl. Subjects may be transfused to reach this cut-off.\n* Platelet count \\>= 80,000/mm\\^3\n\n  j. Serology:\n* Seronegative for HIV antibody. (The experimental treatment being evaluated in this protocol depends on an intact immune system. Patients who are HIV seropositive can have decreased immune competence and thus may be less responsive to the experimental treatment and more susceptible to its toxicities.)\n* Seronegative for active hepatitis B, and seronegative for hepatitis C antibody. If hepatitis C antibody test is positive, then patient must be tested for the presence of antigen by RT-PCR and be HCV RNA negative.\n\n  k. Chemistry:\n* Serum ALT/AST \\<= 2.5 times the upper limit of normal.\n* Serum creatinine \\<= 1.6 mg/dl.\n* Total bilirubin \\<= 2 mg/dl, except in patients with Gilbert's Syndrome, who must have a total bilirubin \\<= 3 mg/dl.\n\n  l. IOCBP must have a negative pregnancy test or evidence that they are not pregnant (e.g., ultrasound or serial HCG measurements) prior to the start of treatment because of the potentially dangerous effects of the treatment on the fetus.\n\n  m. Patients must have completed any prior systemic therapy at the time of enrollment.\n\nNote: Patients may have undergone minor surgical procedures or local radiotherapy within the past 4 weeks, as long as related major organ toxicities have recovered to grade 1 or less.\n\nn. More than two weeks must have elapsed since any prior palliation for major bronchial occlusion or bleeding at the time the patient receives the preparative regimen, and patient's toxicities must have recovered to a grade 1 or less.\n\no. Subjects must be co-enrolled in protocol 03-C-0277.\n\nEXCLUSION CRITERIA:\n\n1. Participants who are nursing because of the potentially dangerous effects of the treatment on the infant.\n2. Ongoing need for pharmacological immunosuppression, including steroids\n3. Active systemic infections (e.g.: requiring anti-infective treatment), coagulation disorders or any other active or uncompensated major medical illnesses\n4. Major bronchial occlusion or bleeding not amenable to palliation.\n5. Any form of primary immunodeficiency (such as Severe Combined Immunodeficiency\n\n   Disease and AIDS).\n6. Concurrent opportunistic infections (The experimental treatment being evaluated in this protocol depends on an intact immune system. Patients who have decreased immune competence may be less responsive to the experimental treatment and more susceptible to its toxicities.)\n7. History of severe immediate hypersensitivity reaction to any of the agents used in this study.\n8. For select patients with a clinical history prompting cardiac evaluation: last known LVEF \\<= 45%.\n9. For select patients with a clinical history prompting pulmonary evaluation: known FEV1 \\<= 50%\n10. Any of the following will exclude patients from the high-dose aldesleukin arm, but may be eligible for the low-dose aldesleukin arm:\n\n    * Greater than 2 invasive thoracic procedures\n    * Poor exercise tolerance\n    * Greater than 66 years of age\n    * Clinically significant patient history which in the judgment of the Principal Investigator would compromise the patient s ability to tolerate high-dose.\n11. Patients who are receiving any other investigational agents.",
+    "healthyVolunteers": false,
+    "maximumAge": "72 Years",
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "T Cell Receptor Immunotherapy for Patients With Metastatic Non-Small Cell Lung Cancer",
+    "nctId": "NCT02133196",
+    "officialTitle": "A Phase II Study Using Autologous Young Tumor-Infiltrating Lymphocytes Derived From Patients With Non-Small Cell Lung Cancer Following Non-Myeloablative Lymphocyte Depleting Preparative Regimen"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "NIH",
+     "name": "National Cancer Institute (NCI)"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-11-23"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D015179",
+      "term": "Colorectal Neoplasms"
+     },
+     {
+      "id": "C563020",
+      "term": "Anal Canal Carcinoma"
+     },
+     {
+      "id": "D009362",
+      "term": "Neoplasm Metastasis"
+     },
+     {
+      "id": "D018358",
+      "term": "Neuroendocrine Tumors"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D016634",
+      "term": "Radiosurgery"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "SBRT",
+      "type": "RADIATION"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Liver Metastases",
+     "Colorectal Cancer",
+     "Anal Canal Cancer",
+     "Gastrointestinal Neuroendocrine Tumors"
+    ],
+    "keywords": [
+     "SBRT",
+     "radiation",
+     "Neoplasm Metastasis",
+     "Colorectal Neoplasms",
+     "Anal Canal",
+     "Neuroendocrine Tumors"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "São Paulo",
+      "country": "Brazil",
+      "facility": "Instituto do Cancer do Estado de São Paulo",
+      "geoPoint": {
+       "lat": -23.5475,
+       "lon": -46.63611
+      },
+      "state": "São Paulo",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "This is a Phase II study to determine the efficacy of SBRT to treat liver metastases in patients with Colorectal Adenocarcinoma, Carcinoma of the Anal Canal and Gastrointestinal Neuroendocrine Tumors that are not amenable to surgery. Patients should have no evidence of extra-hepatic disease or have disease that is planned to be treated with curative intent.\n\nTherefore, SBRT is being considered as a potentially curative procedure."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Karnofsky Performance Scale (KPS) equal or greater than 70\n* 1 to 4 liver metastases with an individual maximum diameter of up to 5 cm\n* Lesions considered unresectable or patients considered unfit for surgery\n* Histology of the primary tumor: colorectal adenocarcinoma, carcinoma of the anal canal or gastrointestinal neuroendocrine tumors.\n* Absence of evidence of extra-hepatic disease or extra-hepatic disease to be treated with curative intent.\n* Minimum interval of 2 weeks between systemic chemotherapy and SBRT.\n* Adequate bone marrow function defined as:\n* absolute neutrophils count \\> 1,800 cells / mm 3\n* platelets \\> 100,000 cells / mm 3\n* hemoglobin \\> 8.0 g / dl ( transfusion or other intervention accepted)\n\nExclusion Criteria:\n\n* Concomitant chemotherapy\n* Prior radiotherapy to the upper abdomen\n* Pregnancy\n* Underlying Cirrhosis\n* Active hepatitis or clinically significant liver failure\n* Prior invasive neoplasm except for non-melanoma skin cancer, or unless more than five years without evidence of disease\n* Severe Comorbidity\n* Current anticoagulant treatment",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Stereotactic Body Radiation Therapy (SBRT) for Unresectable Liver Metastases",
+    "nctId": "NCT02185443",
+    "officialTitle": "Stereotactic Body Radiation Therapy for the Treatment of Unresectable Liver Metastases in Patients With Colorectal Adenocarcinoma, Carcinoma of the Anal Canal and Gastrointestinal Neuroendocrine Tumors"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "University of Sao Paulo"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2024-12-09"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D015179",
+      "term": "Colorectal Neoplasms"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D016031",
+      "term": "Liver Transplantation"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Liver transplantation",
+      "type": "PROCEDURE"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Colorectal Cancer"
+    ],
+    "keywords": [
+     "Liver metastases",
+     "Transplantation"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Oslo",
+      "country": "Norway",
+      "facility": "Oslo University Hospital",
+      "geoPoint": {
+       "lat": 59.91273,
+       "lon": 10.74609
+      },
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "The patients will receive hepatectomy as a 2 stage procedure. In the first surgical procedure liver segments 2-3 are removed and liver donor segments 2-3 inserted. After growth of donor segments 2-3, the remaining liver segments of the recipient are removed. The patient will at this time have only donor liver tissue in place."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically verified adenocarcinoma in colon/rectum.\n* Liver metastases, not amenable to liver resection\n* No signs of extra hepatic metastatic disease or local recurrence according to PET/CT scan within 4 weeks prior to the faculty meeting at the transplant unit, except patients may have 1-3 resectable lung lesions all\\<15mm.\n* No signs of extra hepatic metastatic disease on CT thorax/abdomen/pelvis within 4 weeks prior to the faculty meeting at the transplant unit, except patients may have 1-3 resectable lung lesions all\\<15mm.\n* No local recurrence according to MR-pelvis scan in patients with rectal cancer within 4 weeks prior to the faculty meeting at the transplant unit\n* No signs of local recurrence judged by colonoscopy / CT colography within 12 months prior to the faculty meeting at the transplant unit\n* Good performance status, ECOG 0 or 1.\n* Satisfactory blood tests: Hb \\>10g/dl, neutrophiles \\>1.0 (after any G-CSF), TRC \\>75, Bilirubin\\<2 x upper normal level, ASAT,ALAT\\<5 x upper normal level, Creatinine \\<1.25 x upper normal level. Albumin above lower normal level.\n* Signed informed consent and expected cooperation of the patients for the treatment and follow up must be obtained and documented according to GCP, and national/local regulations.\n* All patients should have received at least 8 weeks of chemotherapy.\n\nExclusion Criteria:\n\n* Weight loss \\>10% the last 6 months\n* Patient BMI \\> 30\n* Previous diagnosed bone or CNS metastatic disease.\n* Previous diagnosed cancer mammae or malignant melanoma.\n* Palliative resection of primary CRC tumor.",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Partial Liver Segment 2/3 Transplantation Study",
+    "nctId": "NCT02215889",
+    "officialTitle": "A Phase I/II Clinical Trial to Evaluate the Benefit and Efficacy of Liver Resection And Partial Liver Segment 2/3 Transplantation With Delayed Total Hepatectomy as Treatment for Selected Patients With Liver Metastases From ColoRectal Carcinoma"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Oslo University Hospital"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2024-02-06"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D009369",
+      "term": "Neoplasms"
+     },
+     {
+      "id": "D015179",
+      "term": "Colorectal Neoplasms"
+     },
+     {
+      "id": "D011183",
+      "term": "Postoperative Complications"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Preoperative MRI scan",
+      "type": "OTHER"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Cancer",
+     "Colorectal Neoplasms",
+     "Colon, Sigmoid",
+     "Magnetic Resonance Imaging",
+     "General Surgery"
+    ],
+    "keywords": [
+     "Cancer",
+     "Colorectal Neoplasms",
+     "Colon, Sigmoid",
+     "Magnetic Resonance Imaging",
+     "General Surgery",
+     "Postoperative Complications"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Huntingdon",
+      "country": "United Kingdom",
+      "facility": "Hinchingbrooke Hospital",
+      "geoPoint": {
+       "lat": 52.33049,
+       "lon": -0.18651
+      },
+      "state": "Cambridgeshire",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "Crewe",
+      "country": "United Kingdom",
+      "facility": "Leighton Hospital",
+      "geoPoint": {
+       "lat": 53.09787,
+       "lon": -2.44161
+      },
+      "state": "Cheshire",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "Stockton-on-Tees",
+      "country": "United Kingdom",
+      "facility": "University Hospital of North Tees",
+      "geoPoint": {
+       "lat": 54.56848,
+       "lon": -1.3187
+      },
+      "state": "County Durham",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "Patients with suspected or proven sigmoid colon adenocarcinoma, eligible for curative treatment whose MRI can be reviewed prior to surgery and has no decision regarding radical treatment are eligible. Patient are randomised to the control arm which the standard care of preoperative CT imaging and subsequent discussion by the Multidisciplinary Team or the interventional arm which has the additional use of MRI imaging and subsequent discussion by the Multidisciplinary Team. Patients are followed up at 1 and 3 years together with QoL questionnaires."
+   },
+   "designModule": {
+    "phases": [
+     "NA"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n1. Have a suspected or proven sigmoid colon adenocarcinoma\n2. Is eligible for curative treatment\n3. Has no irresectable metastatic disease\n4. MRI can be reviewed by an MDT prior to surgery\n5. Has no decision regarding radical treatment\n6. Have provided written informed consent to participate in the study\n7. Be aged 16 years or over\n\nExclusion Criteria:\n\n1. Have metastatic disease (including resectable liver metastases)\n2. Have a synchronous second malignancy\n3. Are contraindicated for MRI\n4. Are contraindicated for or have allergy to Buscopan (e.g. glaucoma, small or large bowel obstruction, GFR\\<30)\n5. Have severe co-morbidities or previous medical history that prevent the application of eventual chemo/radiotherapy",
+    "healthyVolunteers": false,
+    "minimumAge": "16 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "CHILD",
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Improving Radical Treatment Through MRI Evaluation of Pelvic Sigmoid Cancers",
+    "nctId": "NCT02222844",
+    "officialTitle": "Improving Radical Treatment Through MRI Evaluation of Pelvic Sigmoid Cancers"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Imperial College London"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2024-10-17"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D002289",
+      "term": "Carcinoma, Non-Small-Cell Lung"
+     },
+     {
+      "id": "D001932",
+      "term": "Brain Neoplasms"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "hippocampal-sparing WBRT",
+      "type": "RADIATION"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Non-Small-Cell Lung Cancer (NSCLC)",
+     "Brain Metastasis"
+    ],
+    "keywords": [
+     "Neurobehavioral Assessments",
+     "Neurocognitive Functions (NCF)",
+     "Prophylactic Cranial Irradiation (PCI)",
+     "Hippocampus",
+     "Hippocampal-Sparing PCI"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Taoyuan",
+      "country": "Taiwan",
+      "facility": "Chang Gung Memorial Hospital",
+      "geoPoint": {
+       "lat": 24.99368,
+       "lon": 121.29696
+      },
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "Background. During the clinical course of patients with locoregionally advanced non-small-cell lung cancer (LA-NSCLC) who have undergone aggressive treatment, brain metastasis (BM) is a frequent seen pattern of disease relapse, which cannot be ignored. It still remains unresolved whether prophylactic cranial irradiation (PCI) via whole brain radiotherapy (WBRT) should be recommended for NSCLC patients with stage III or pathologically nodal positive disease. Actually, PCI would significantly decrease the incidence of BM; however, potential WBRT-related neurocognitive function (NCF) sequelae are indeed a concern, which has made PCI seldom applied in clinical practice. In terms of the time course of WBRT-induced NCF decline, it might vary considerably according to the specific domains which are selected to be measured. Early neurocognitive decline principally involve impairments of episodic memory, which has been significantly associated with functions of the hippocampus. This study thus aims to explore the impact of PCI on the subsequent risk of developing BM and the multi-domain neurobehavioral functions in our eligible patients.\n\nMethods. Potentially eligible subjects are postoperative NSCLC patients with a status of pathologically nodal metastasis (pN+). Patients randomly assigned to the PCI arm will undergo the course of hippocampal-sparing PCI after they complete the fourth course of adjuvant platinum-based chemotherapy. Radiotherapy dose will be 3000 cGy in 15 fractions during three weeks. Except for the administration of hippocampal-sparing PCI, patients assigned to the observation arm should receive the same baseline and follow-up brain imaging examinations and neurocognitive assessments as those in PCI arm. Accordingly, a battery of neuropsychological measures, which includes 7 standardized neuropsychological tests (e.g., executive functions, verbal \\& non-verbal memory, working memory, and psychomotor speed), is used to evaluate neurobehavioral functions for our registered patients.\n\nExpected results. This randomized controlled study aims to verify that the incidence of BM still can significantly be reduced by hippocampal-sparing PCI; additionally, NCF preservation regarding neurobehavioral assessments might also be achieved by hippocampal-sparing PCI as compared with the observation arm without PCI. No matter what the final results present, it is believed that this randomized controlled trial (RCT) will provide us solid evidence concerning the exact value of hippocampal-sparing PCI in our patient setting."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinical diagnosis of NSCLC\n* Must be adult patients (≥ 18 years old) who have received definitive surgery and have a permanent pathology of nodal metastasis\n* Platinum-based chemotherapy is mandatory\n* Good performance status better than Eastern Cooperative Group (ECOG) of 2 or a general status of Karnofsky (KPS) \\> 70 %\n* Should have sufficient proficiency in Mandarin language\n\nExclusion Criteria:\n\n* Have received prior cranial irradiation\n* Presence of other active primary cancer (exception of basal cell carcinoma of skin and cervical carcinoma in situ)\n* Radiographic evidence of brain metastasis/metastases\n* Clinical evidence of extracranial metastatic disease\n* Hypersensitivity to magnetic resonance (MR) contrast enhancer\n* Serious medical or psychiatric illness",
+    "healthyVolunteers": false,
+    "maximumAge": "80 Years",
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Hippocampal-Sparing Prophylactic Cranial Irradiation in Pathologically Nodal Positive Non-Small-Cell Lung Cancer",
+    "nctId": "NCT02448992",
+    "officialTitle": "Neuropsychological and Oncological Outcomes After Hippocampal-Sparing Prophylactic Cranial Irradiation in Postoperative Patients With Pathologically Nodal Positive Non-Small-Cell Lung Cancer - A Prospective Follow-up Study"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "Chang Gung Memorial Hospital"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2023-05-01"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "conditionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D002289",
+      "term": "Carcinoma, Non-Small-Cell Lung"
+     },
+     {
+      "id": "D008175",
+      "term": "Lung Neoplasms"
+     }
+    ]
+   },
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D007208",
+      "term": "Indocyanine Green"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "indocyanine green",
+      "type": "DRUG"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ],
+    "keywords": [
+     "lung cancer",
+     "segmentectomy",
+     "robotic surgery",
+     "near-infrared fluorescent",
+     "IC-GREEN",
+     "indocyanine green",
+     "early-stage lung cancer"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Hamilton",
+      "country": "Canada",
+      "facility": "St. Joseph's Healthcare Hamilton",
+      "geoPoint": {
+       "lat": 43.25011,
+       "lon": -79.84963
+      },
+      "state": "Ontario",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "Lungs are made up of individual lobes. When a lung cancer tumour is detected in one of these lobes, surgeons typically perform a Lobectomy. A Lobectomy is the surgery most commonly done to treat early-stage lung cancer and requires removal of an entire lobe of the lung, which removes a large amount of lung tissue For patients with small tumours saving as much healthy lung tissue as possible is important. Each lobe of the lung has smaller sections called segments. When a lung cancer is in one of these segments, it is possible to remove that segment, without removing the entire lobe. This surgery is called a segmentectomy. Compared to a lobectomy, a segmentectomy saves a larger amount of healthy lung tissue.\n\nWith the advances in screening technology for lung cancer tumours, an increasing amount of very small lung cancer tumours are being found, and the demand for segmentectomy is increasing. A segmentectomy is a hard surgery to perform robotically because it is difficult to view the tissue lines that separate each segment within the lobe. As a result, it is difficult for the surgeon to see exactly which pieces of tissue should be removed. Because of these challenges, many patients having robotic surgery will have a lobectomy, even if a full lobectomy is not needed.\n\nNear-Infrared Fluorescence (NIF) using indocyanine green (ICG) fluorescent dye is a recent advancement in the robotic platform of robotic surgery. The surgeon will view the CT scan to determine which segment the tumour is located in. Once identified, the surgeon will isolate the segment by cutting off the blood supply to that segment. Then ICG will be injected into a vein. It is expected that the entire lung, except the isolated segment, which will remain 'dark' as it was isolated from blood supply, will fluoresce, giving off a green hue when viewed with the da Vinci Firefly camera. The surgeon will identify 'dark' segment, and will remove it. A pathologist will examine the excised tissue to ensure that the tumour was removed in its entirety. Once confirmed, the surgeon will end the procedure. If the pathologist determines that the segment removed did not contain the entire tumour, then the surgeon will perform a routine lobectomy. This ensures patient safety and confirms that all participants will have the entire tumour removed from their lung."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE1"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age \\> 18 years\n2. Tumor size \\<3 cm\n3. Clinical Stage 1 Non-Small Cell Lung Cancer (NSCLC)\n4. CT-imaging confirming that the tumour is confined to the one broncho-pulmonary segment, rendering the patient a candidate for segmental resection.\n\nExclusion Criteria:\n\n1. Hypersensitivity or allergy to ICG, sodium iodide or iodine\n2. Women who are currently pregnant or are breast feeding; or women of child bearing potential who are not currently taking adequate birth control.",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "ALL",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Near-Infrared Fluorescence Guided Robotic Pulmonary Segmentectomy for Early Stage Lung Cancer",
+    "nctId": "NCT02570815",
+    "officialTitle": "Near-Infrared Fluorescence Guided Robotic Pulmonary Segmentectomy for Early Stage Lung Cancer: Analysis of Accuracy and Added Value"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "St. Joseph's Healthcare Hamilton"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-02-02"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ },
+ {
+  "derivedSection": {
+   "interventionBrowseModule": {
+    "meshes": [
+     {
+      "id": "D017239",
+      "term": "Paclitaxel"
+     }
+    ]
+   }
+  },
+  "protocolSection": {
+   "armsInterventionsModule": {
+    "interventions": [
+     {
+      "name": "Paclitaxel",
+      "type": "DRUG"
+     }
+    ]
+   },
+   "conditionsModule": {
+    "conditions": [
+     "Breast Neoplasm Female"
+    ]
+   },
+   "contactsLocationsModule": {
+    "locations": [
+     {
+      "city": "Iowa City",
+      "country": "United States",
+      "facility": "University of Iowa Health Care/Holden Comprehensive Cancer Center",
+      "geoPoint": {
+       "lat": 41.66113,
+       "lon": -91.53017
+      },
+      "state": "Iowa",
+      "status": "RECRUITING"
+     },
+     {
+      "city": "Madison",
+      "country": "United States",
+      "facility": "University of Wisconsin Carbone Cancer Center",
+      "geoPoint": {
+       "lat": 43.07305,
+       "lon": -89.40123
+      },
+      "state": "Wisconsin",
+      "status": "RECRUITING"
+     }
+    ]
+   },
+   "descriptionModule": {
+    "briefSummary": "The hypothesis of this study is that paclitaxel levels increase chromosomal instability (CIN) in tumors and this is lethal to tumors that have pre-existing CIN. Treatment will be administered on an outpatient basis. Paclitaxel will be initiated as standard infusions on days 1, 8, and 15 of a 21-day cycle. Participants will continue with paclitaxel for cycles 2-4 prior to surgery."
+   },
+   "designModule": {
+    "phases": [
+     "PHASE4"
+    ],
+    "studyType": "INTERVENTIONAL"
+   },
+   "eligibilityModule": {
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Women with pathologically demonstrated breast cancer\n* Patients must be candidates for neoadjuvant paclitaxel chemotherapy by their treating oncologist. No other investigational or commercial therapeutic agents may be given concurrently with the paclitaxel.\n* Patients must not have metastatic disease on staging work-up per institutional guidelines.\n* A formalin-fixed paraffin embedded tumor block (preferred) or unstained slides must be available from a prior biopsy of the primary tumor (preferred) or lymph node. A minimum of 8 slides must be available.\n* The primary tumor or lymph node must be readily biopsied by surgery or radiology teams.\n* The primary tumor must be measurable by an imaging modality prior to treatment. This imaging modality is to be repeated after completion of 4 cycles of paclitaxel and prior to surgery. Such imaging modalities may include ultrasound, CT, mammography, or MRI. MRI will be the preferred imaging modality if available because it has the highest accuracy and positive predictive value for predicting pathologic complete response.All imaging will be performed per standard of care at the discretion of the treating physicians.\n* Subjects may not have had prior systemic chemotherapy regimens administered for treatment of their current breast cancer. However, studies (window studies, for example) that are deemed non-therapeutic, including those that utilize agents that are not FDA approved for the treatment of the patient's current breast cancer, are permitted.\n* Patients must have adequate organ and marrow function as determined by the treating oncologist.\n* Patient must be willing to undergo additional biopsy of breast tumor or lymph node.\n* Patient must have the ability and willingness to sign a written informed consent document.\n* Women of childbearing potential (per institutional policy) must agree to use effective contraception as discussed with treating oncologist for the duration of the study.\n\nExclusion Criteria:\n\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to paclitaxel including to other drugs formulated in Cremophor(R) EL (polyoxyethylated castor oil).\n* Patients with known HIV due to concern that chemotherapy may cause further immunosuppression and potential infectious complications.\n* Patients on non-aspirin anti-coagulation (Coumadin, heparins, or clopidogrel) or with documented bleeding disorders will be excluded due to risk of bleeding with biopsy.\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active severe infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, other malignancies requiring therapy or psychiatric illness/social situations that would limit compliance with study requirements as determined by treatment physician.\n* Pregnant women are excluded from this study because paclitaxel is a pregnancy category D drug and may cause deleterious effects to the fetus. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with paclitaxel, breastfeeding should be discontinued if the mother is enrolled in the trial.",
+    "healthyVolunteers": false,
+    "minimumAge": "18 Years",
+    "sex": "FEMALE",
+    "stdAges": [
+     "ADULT",
+     "OLDER_ADULT"
+    ]
+   },
+   "identificationModule": {
+    "briefTitle": "Neoadjuvant Weekly Paclitaxel and Biomarkers of Therapy Response",
+    "nctId": "NCT03096418",
+    "officialTitle": "Neoadjuvant Weekly Paclitaxel and Biomarkers of Therapy Response"
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "class": "OTHER",
+     "name": "University of Wisconsin, Madison"
+    }
+   },
+   "statusModule": {
+    "lastUpdatePostDateStruct": {
+     "date": "2026-06-16"
+    },
+    "overallStatus": "RECRUITING"
+   }
+  }
+ }
+]

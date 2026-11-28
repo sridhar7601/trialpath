@@ -43,7 +43,7 @@ parse:
 	@echo "make parse: not yet (P3)"
 
 graph:
-	@echo "make graph: not yet (P2)"
+	uv run python -m pipeline.build_graph
 
 demo:
 	@echo "make demo: not yet (P4)"
