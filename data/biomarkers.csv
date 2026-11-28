@@ -1,0 +1,20 @@
+key,name,type,synonyms,broader
+HER2,HER2,receptor,HER2|HER-2|HER2/neu|HER-2/neu|ERBB2|human epidermal growth factor receptor 2|human epidermal growth factor receptor-2,
+ER,Estrogen receptor,receptor,ER|estrogen receptor|oestrogen receptor|estrogen-receptor,
+PR,Progesterone receptor,receptor,PR|PgR|progesterone receptor|progesterone-receptor,
+HR,Hormone receptor,receptor,HR|hormone receptor|hormone-receptor|hormonal receptor,
+PDL1,PD-L1,receptor,PD-L1|PDL1|PDL-1|programmed death-ligand 1|programmed death ligand 1|programmed cell death ligand 1,
+EGFR,EGFR,gene,EGFR|epidermal growth factor receptor,
+KRAS,KRAS,gene,KRAS|K-RAS,
+KRAS_G12C,KRAS G12C,gene,KRAS G12C|KRASG12C|KRAS p.G12C|KRAS-G12C|G12C,KRAS
+NRAS,NRAS,gene,NRAS|N-RAS,
+BRAF,BRAF,gene,BRAF|B-RAF,
+BRAF_V600E,BRAF V600E,gene,BRAF V600E|BRAFV600E|BRAF V600|BRAF-V600E|V600E,BRAF
+PIK3CA,PIK3CA,gene,PIK3CA,
+BRCA,BRCA1/2,gene,BRCA|BRCA1|BRCA2|BRCA1/2|BRCA 1/2|gBRCA|germline BRCA,
+ESR1,ESR1,gene,ESR1,
+MET,MET,gene,MET exon 14|METex14|MET exon14,
+ALK,ALK,fusion,ALK|anaplastic lymphoma kinase,
+ROS1,ROS1,fusion,ROS1|ROS-1,
+RET,RET,fusion,RET,
+NTRK,NTRK,fusion,NTRK|NTRK1|NTRK2|NTRK3|NTRK1/2/3,

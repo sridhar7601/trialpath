@@ -17,6 +17,7 @@ from pipeline.fetch_mesh import (
     broader_edges,
     fetch_mesh,
     iter_descriptors,
+    load_all_descriptors,
     parent_tree_number,
     with_ancestors,
 )
@@ -120,6 +121,7 @@ def test_parse_reads_name_and_sorted_tree_numbers(descriptors: list[Descriptor])
         mesh_id=BREAST_NEOPLASMS,
         name="Breast Neoplasms",
         tree_numbers=("C04.588.180", "C17.800.090.500"),
+        synonyms=("Breast Cancer", "Mammary Carcinoma, Human", "Tumors, Breast"),
     )
 
 
@@ -202,6 +204,7 @@ def test_fetch_mesh_writes_the_terms_the_trials_use(settings: Settings) -> None:
         "meshId": "D001943",
         "name": "Breast Neoplasms",
         "treeNumbers": ["C04.588.180", "C17.800.090.500"],
+        "synonyms": ["Breast Cancer", "Mammary Carcinoma, Human", "Tumors, Breast"],
     }
     source = written["source"]
     assert source["meshYear"] == 2026
@@ -259,3 +262,30 @@ def test_refresh_gives_the_same_file_byte_for_byte(settings: Settings) -> None:
 def test_without_a_trial_snapshot_it_says_what_to_run(settings: Settings) -> None:
     with pytest.raises(MissingTrialsError, match="make data"):
         run(settings, FakeNlm())
+
+
+def test_terms_named_by_parsed_criteria_are_kept_with_their_ancestors(settings: Settings) -> None:
+    write_snapshot(settings, [study(1, [], [])], "2026-11-28T09:30:00+00:00")
+    nlm = FakeNlm()
+    before = run(settings, nlm)
+    settings.criteria_dir.mkdir(parents=True)
+    line = {"nct": "NCT00000001", "criteria": [{"concepts": ["mesh:D001943", "bio:HER2:positive"]}]}
+    (settings.criteria_dir / "01.jsonl").write_text(json.dumps(line) + "\n", encoding="utf-8")
+
+    after = run(settings, nlm)
+
+    assert before.tree.descriptors == ()
+    assert not after.up_to_date  # new criteria mean a rebuild
+    assert BREAST_NEOPLASMS in {item.mesh_id for item in after.tree.descriptors}
+    assert len(after.tree.descriptors) == 6
+    assert after.tree.source.criteria_terms == 1
+
+
+def test_every_descriptor_is_cached_for_the_criteria_parser(settings: Settings) -> None:
+    write_snapshot(settings, [study(1, [BREAST_NEOPLASMS], [])], "2026-11-28T09:30:00+00:00")
+
+    run(settings, FakeNlm())
+
+    everything = load_all_descriptors(settings)
+    assert everything is not None
+    assert len(everything) == 10  # all of C and D, not only what the trials use

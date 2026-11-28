@@ -1,0 +1,14 @@
+{
+  "id": "egfr_nsclc",
+  "label": "Fictional patient B: EGFR-mutated lung cancer with brain metastases, 64, Boston",
+  "summary": "64-year-old man with metastatic non-small cell lung cancer, adenocarcinoma, EGFR exon 19 deletion, with brain metastases. Progressed on osimertinib. ECOG 1.",
+  "age": 64,
+  "sex": "MALE",
+  "location": {"label": "Boston, United States", "latitude": 42.3601, "longitude": -71.0589},
+  "conditions": [{"meshId": "D002289", "name": "Carcinoma, Non-Small-Cell Lung"}],
+  "biomarkers": {"EGFR": "mutated", "ALK": "negative", "PDL1": "negative"},
+  "priorTherapies": ["drug:osimertinib"],
+  "other": ["cond:metastatic", "cond:brain_metastases"],
+  "ecog": 1,
+  "labs": {"ANC": 3.4, "platelets": 245, "hemoglobin": 12.9, "bilirubinXULN": 0.7, "astAltXULN": 0.9, "creatinineClearance": 74}
+}

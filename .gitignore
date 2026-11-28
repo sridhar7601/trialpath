@@ -22,9 +22,12 @@ htmlcov/
 node_modules/
 web/dist/
 
-# Data: raw downloads and caches are rebuilt by `make data`; parsed criteria are committed
+# Data: raw downloads and caches are rebuilt by `make data`
 data/raw/
 data/cache/
+# Rebuilt by `make parse` in under a minute, with no key. The same criteria are in the
+# committed seed (web/public/seed/), which is what the graph is built from.
+data/criteria/
 
 # Relate stores are built by `make graph` and published as a GitHub Release
 *.rl

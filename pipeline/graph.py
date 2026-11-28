@@ -11,7 +11,7 @@ import relate
 from pipeline.embed import dequantize
 from pipeline.jsonio import CamelModel
 from pipeline.queries import QUERIES_DIR, statement, statements
-from pipeline.seed import Row, read_chunk, read_manifest
+from pipeline.seed import Row, read_chunk, read_detail, read_manifest
 
 logger = logging.getLogger(__name__)
 
@@ -58,6 +58,21 @@ def load_seed(conn: relate.Connection, seed_dir: Path, queries_dir: Path = QUERI
         for start in range(0, len(rows), BATCH_ROWS):
             conn.execute(cypher, {"rows": rows[start : start + BATCH_ROWS]}).consume()
         logger.info("  %-22s %7d rows", file.query, len(rows))
+
+    # Then every trial's own rows: sites, sponsor, interventions and criteria.
+    details: dict[str, dict[str, Row]] = {query: {} for query in manifest.detail_queries}
+    for nct in manifest.trials:
+        for query, rows in read_detail(seed_dir, nct).items():
+            for row in rows:
+                # A site shared by several trials is written once.
+                key = row["id"] if query == "load_sites" else f"{nct}:{len(details[query])}"
+                details[query][key] = row
+    for query in manifest.detail_queries:
+        cypher = statement(query, queries_dir)
+        rows = list(details[query].values())
+        for start in range(0, len(rows), BATCH_ROWS):
+            conn.execute(cypher, {"rows": rows[start : start + BATCH_ROWS]}).consume()
+        logger.info("  %-22s %7d rows", query, len(rows))
 
 
 def graph_stats(

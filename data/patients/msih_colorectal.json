@@ -1,0 +1,14 @@
+{
+  "id": "msih_colorectal",
+  "label": "Fictional patient C: MSI-high metastatic colorectal cancer, 72, London",
+  "summary": "72-year-old woman with metastatic colorectal adenocarcinoma, microsatellite instability-high (MSI-H, dMMR), BRAF and KRAS wild-type. Progressed after fluorouracil and oxaliplatin. No prior immunotherapy. ECOG 0.",
+  "age": 72,
+  "sex": "FEMALE",
+  "location": {"label": "London, United Kingdom", "latitude": 51.5074, "longitude": -0.1278},
+  "conditions": [{"meshId": "D015179", "name": "Colorectal Neoplasms"}],
+  "biomarkers": {"MSI": "high", "KRAS": "wildtype", "BRAF": "wildtype"},
+  "priorTherapies": ["drug:fluorouracil", "drug:oxaliplatin"],
+  "other": ["cond:metastatic"],
+  "ecog": 0,
+  "labs": {"ANC": 2.8, "platelets": 190, "hemoglobin": 10.9, "bilirubinXULN": 0.8, "astAltXULN": 1.4, "creatinineClearance": 58}
+}

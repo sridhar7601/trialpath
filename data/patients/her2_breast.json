@@ -1,0 +1,14 @@
+{
+  "id": "her2_breast",
+  "label": "Fictional patient A: HER2-positive metastatic breast cancer, 52, Chennai",
+  "summary": "52-year-old woman with HER2-positive, hormone receptor-negative metastatic breast cancer. Progressed after first-line trastuzumab, pertuzumab and docetaxel. ECOG 1.",
+  "age": 52,
+  "sex": "FEMALE",
+  "location": {"label": "Chennai, India", "latitude": 13.0827, "longitude": 80.2707},
+  "conditions": [{"meshId": "D001943", "name": "Breast Neoplasms"}],
+  "biomarkers": {"HER2": "positive", "ER": "negative", "PR": "negative"},
+  "priorTherapies": ["drug:trastuzumab", "drug:pertuzumab", "drug:docetaxel"],
+  "other": ["cond:metastatic"],
+  "ecog": 1,
+  "labs": {"ANC": 2.1, "platelets": 210, "hemoglobin": 11.8, "LVEF": 58, "bilirubinXULN": 0.6, "astAltXULN": 1.1, "creatinineClearance": 82}
+}

@@ -40,13 +40,18 @@ data:
 	uv run python -m pipeline.fetch_mesh
 
 parse:
-	@echo "make parse: not yet (P3)"
+	uv run python -m pipeline.parse_criteria
+	uv run python -m pipeline.fetch_mesh
 
 graph:
 	uv run python -m pipeline.build_graph
 
-demo:
-	@echo "make demo: not yet (P4)"
+# Built from the committed seed when it is missing: no network, no model, no key.
+data/trialpath.rl:
+	uv run python -m pipeline.build_graph --from-seed
+
+demo: data/trialpath.rl
+	uv run trialpath match data/patients/her2_breast.json data/patients/egfr_nsclc.json data/patients/msih_colorectal.json
 
 web:
 	@echo "make web: not yet (P6)"

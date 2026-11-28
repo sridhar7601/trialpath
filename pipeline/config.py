@@ -89,6 +89,21 @@ class Settings(BaseSettings):
         return self.data_dir / "cache" / "llm"
 
     @property
+    def criteria_dir(self) -> Path:
+        """Parsed eligibility criteria, one line per trial. Committed, so no key is needed."""
+        return self.data_dir / "criteria"
+
+    @property
+    def patients_dir(self) -> Path:
+        """The fictional demo patients. Committed."""
+        return self.data_dir / "patients"
+
+    @property
+    def patient_vectors_path(self) -> Path:
+        """Search vectors of the demo patients, so the demo runs without loading the model."""
+        return self.data_dir / "patient_vectors.json"
+
+    @property
     def embedding_cache_dir(self) -> Path:
         """Trial text vectors, so a rebuild does not run the model again. Git-ignored."""
         return self.data_dir / "cache" / "embeddings"

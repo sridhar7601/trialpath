@@ -4,17 +4,23 @@ from __future__ import annotations
 
 import hashlib
 import json
-from collections.abc import Sequence
+from collections.abc import Iterator, Sequence
 from pathlib import Path
 
 import numpy as np
 import pytest
+import relate
 
 from pipeline.config import REPO_ROOT, Settings
+from pipeline.criteria_rules import TrialCriteria, parse_trial
 from pipeline.embed import DIMENSIONS, Matrix
 from pipeline.fetch_mesh import MeshTree
-from pipeline.fetch_trials import Study
+from pipeline.fetch_trials import Study, condition_mesh_ids
+from pipeline.graph import load_seed
 from pipeline.jsonio import read_json
+from pipeline.lexicon import Lexicon
+from pipeline.parse_criteria import ancestors
+from pipeline.seed import build_seed_data, write_seed
 
 FIXTURES = Path(__file__).parent / "fixtures"
 
@@ -69,3 +75,50 @@ def studies20() -> list[Study]:
 def mesh_tree() -> MeshTree:
     """The committed MeSH tree."""
     return MeshTree.model_validate(read_json(REPO_ROOT / "data" / "mesh_tree.json"))
+
+
+@pytest.fixture(scope="session")
+def lexicon(mesh_tree: MeshTree) -> Lexicon:
+    """The vocabulary from the committed MeSH tree and the curated tables."""
+    return Lexicon.from_files(mesh_tree.descriptors, REPO_ROOT / "data")
+
+
+@pytest.fixture(scope="session")
+def criteria20(
+    studies20: list[Study], mesh_tree: MeshTree, lexicon: Lexicon
+) -> dict[str, TrialCriteria]:
+    """The 20 fixture trials parsed by the rule-based parser."""
+    parsed = {}
+    for study in studies20:
+        nct = study["protocolSection"]["identificationModule"]["nctId"]
+        text = study["protocolSection"]["eligibilityModule"]["eligibilityCriteria"]
+        own = ancestors(condition_mesh_ids(study), mesh_tree.descriptors)
+        parsed[nct] = parse_trial(nct, text, lexicon, own)
+    return parsed
+
+
+@pytest.fixture
+def seed_dir(
+    studies20: list[Study],
+    mesh_tree: MeshTree,
+    lexicon: Lexicon,
+    criteria20: dict[str, TrialCriteria],
+    embedder: FakeEmbedder,
+    tmp_path: Path,
+) -> Path:
+    """A seed built from the 20 fixture trials."""
+    data = build_seed_data(studies20, mesh_tree, embedder, None, lexicon, criteria20)
+    out = tmp_path / "seed"
+    write_seed(out, data, embedder_name=embedder.name, source={"test": True})
+    return out
+
+
+@pytest.fixture
+def graph(seed_dir: Path) -> Iterator[relate.Connection]:
+    """An in-memory store loaded with the 20 fixture trials."""
+    connection = relate.connect(":memory:")
+    try:
+        load_seed(connection, seed_dir)
+        yield connection
+    finally:
+        connection.close()

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import gzip
 import hashlib
+import json
 import logging
 import time
 from collections.abc import Callable, Iterable, Iterator
@@ -49,11 +50,12 @@ class MissingTrialsError(RuntimeError):
 
 
 class Descriptor(CamelModel):
-    """One MeSH descriptor, with its tree numbers in the kept branches."""
+    """One MeSH descriptor: its tree numbers in the kept branches, and its other names."""
 
     mesh_id: str
     name: str
     tree_numbers: tuple[str, ...]
+    synonyms: tuple[str, ...] = ()
 
 
 class MeshSource(CamelModel):
@@ -64,6 +66,9 @@ class MeshSource(CamelModel):
     sha256: str
     trials_fetched_at: str
     trial_count: int
+    # MeSH terms named by the parsed eligibility criteria (0 before `make parse` has run).
+    criteria_terms: int = 0
+    criteria_sha256: str = ""
 
 
 class MeshTree(CamelModel):
@@ -112,7 +117,18 @@ def iter_descriptors(path: Path) -> Iterator[Descriptor]:
                 if node.text and node.text.startswith(KEPT_BRANCHES)
             )
             if mesh_id and name and tree_numbers:
-                yield Descriptor(mesh_id=mesh_id, name=name, tree_numbers=tuple(tree_numbers))
+                # Entry terms: "Breast Cancer" and "Mammary Carcinoma" for Breast Neoplasms.
+                terms = {
+                    node.text.strip()
+                    for node in element.iterfind("ConceptList/Concept/TermList/Term/String")
+                    if node.text
+                }
+                yield Descriptor(
+                    mesh_id=mesh_id,
+                    name=name,
+                    tree_numbers=tuple(tree_numbers),
+                    synonyms=tuple(sorted(terms - {name})),
+                )
             root.clear()
 
 
@@ -168,6 +184,31 @@ def _sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def all_descriptors_path(settings: Settings) -> Path:
+    """Every C and D descriptor with its synonyms, as JSON: quick to read back. Git-ignored."""
+    return settings.mesh_dir / f"descriptors{settings.mesh_year}.json"
+
+
+def load_all_descriptors(settings: Settings) -> list[Descriptor] | None:
+    """Every C and D descriptor, or ``None`` before ``make data`` has run."""
+    path = all_descriptors_path(settings)
+    if not path.exists():
+        return None
+    return [Descriptor.model_validate(item) for item in read_json(path)]
+
+
+def criteria_mesh_ids(settings: Settings) -> set[str]:
+    """MeSH IDs that the parsed eligibility criteria in ``data/criteria/`` refer to."""
+    found: set[str] = set()
+    for path in sorted(settings.criteria_dir.glob("*.jsonl")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            for criterion in json.loads(line).get("criteria", []):
+                for concept in criterion.get("concepts", []):
+                    if concept.startswith("mesh:"):
+                        found.add(concept.removeprefix("mesh:"))
+    return found
+
+
 def load_mesh_tree(settings: Settings) -> MeshTree | None:
     """The committed tree, or ``None`` if it is missing or not readable."""
     path = settings.mesh_tree_path
@@ -203,15 +244,23 @@ def fetch_mesh(
         with PoliteClient(settings, transport=transport, sleep=sleep) as client:
             client.download(url, archive)
 
+    criteria_ids = criteria_mesh_ids(settings)
     source = MeshSource(
         mesh_year=settings.mesh_year,
         url=url,
         sha256=_sha256(archive),
         trials_fetched_at=manifest.fetched_at,
         trial_count=manifest.count,
+        criteria_terms=len(criteria_ids),
+        criteria_sha256=hashlib.sha256("\n".join(sorted(criteria_ids)).encode()).hexdigest(),
     )
     previous = load_mesh_tree(settings)
-    if not refresh and previous is not None and previous.source == source:
+    if (
+        not refresh
+        and previous is not None
+        and previous.source == source
+        and all_descriptors_path(settings).exists()
+    ):
         return MeshResult(tree=previous, up_to_date=True)
 
     condition_ids: set[str] = set()
@@ -221,6 +270,7 @@ def fetch_mesh(
         intervention_ids.update(intervention_mesh_ids(study))
 
     descriptors = list(iter_descriptors(archive))
+    write_json(all_descriptors_path(settings), [item.to_json() for item in descriptors])
     known = {item.mesh_id for item in descriptors}
     logger.info("MeSH %d: %d descriptors in branches C and D", settings.mesh_year, len(descriptors))
     logger.info(
@@ -232,7 +282,8 @@ def fetch_mesh(
         len(intervention_ids - known),
     )
 
-    kept = with_ancestors(condition_ids | intervention_ids, descriptors)
+    logger.info("Parsed eligibility criteria name %d terms", len(criteria_ids))
+    kept = with_ancestors(condition_ids | intervention_ids | criteria_ids, descriptors)
     tree = MeshTree(source=source, descriptors=tuple(kept))
     write_json(settings.mesh_tree_path, tree.to_json())
     return MeshResult(tree=tree, up_to_date=False)

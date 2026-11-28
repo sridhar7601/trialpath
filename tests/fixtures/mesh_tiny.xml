@@ -15,6 +15,20 @@
   <DescriptorRecord DescriptorClass="1">
     <DescriptorUI>D001943</DescriptorUI>
     <DescriptorName><String>Breast Neoplasms</String></DescriptorName>
+    <ConceptList>
+      <Concept PreferredConceptYN="Y">
+        <ConceptName><String>Breast Neoplasms</String></ConceptName>
+        <TermList>
+          <Term><String>Breast Neoplasms</String></Term>
+          <Term><String>Breast Cancer</String></Term>
+          <Term><String>Tumors, Breast</String></Term>
+        </TermList>
+      </Concept>
+      <Concept PreferredConceptYN="N">
+        <ConceptName><String>Mammary Carcinoma, Human</String></ConceptName>
+        <TermList><Term><String>Mammary Carcinoma, Human</String></Term></TermList>
+      </Concept>
+    </ConceptList>
     <TreeNumberList>
       <TreeNumber>C17.800.090.500</TreeNumber>
       <TreeNumber>C04.588.180</TreeNumber>

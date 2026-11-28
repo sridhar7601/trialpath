@@ -20,6 +20,9 @@ dependencies = [
     "typer>=0.29.3",
 ]
 
+[project.scripts]
+trialpath = "pipeline.match:app"
+
 # sentence-transformers needs PyTorch. On Linux the default wheel brings several GB of
 # GPU libraries that this project never uses, so Linux installs the CPU-only build.
 [tool.uv.sources]
@@ -43,6 +46,12 @@ target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "PTH", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+# These two read clinical text, where "≥", "×" and "−" are the characters to match.
+"pipeline/criteria_rules.py" = ["RUF001"]
+"pipeline/lexicon.py" = ["RUF001"]
+"tests/test_criteria_rules.py" = ["RUF001"]
 
 [tool.mypy]
 python_version = "3.11"

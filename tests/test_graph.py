@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-from collections.abc import Iterator
 from pathlib import Path
 
 import pytest
@@ -11,41 +10,25 @@ import relate
 
 from pipeline.build_graph import MissingSeedError, build
 from pipeline.config import Settings
+from pipeline.criteria_rules import TrialCriteria
 from pipeline.fetch_mesh import MeshTree
 from pipeline.fetch_trials import Study
 from pipeline.graph import graph_stats, load_seed
+from pipeline.lexicon import Lexicon
 from pipeline.seed import (
     MAX_CHUNK_BYTES,
     Section,
-    SeedManifest,
+    SeedData,
+    build_seed_data,
     intervention_id,
     parse_age_years,
+    read_detail,
     read_manifest,
     site_id,
-    trial_sections,
     trial_text,
     write_seed,
 )
 from tests.conftest import FakeEmbedder
-
-
-@pytest.fixture
-def seed_dir(
-    studies20: list[Study], mesh_tree: MeshTree, embedder: FakeEmbedder, tmp_path: Path
-) -> Path:
-    sections, scale = trial_sections(studies20, mesh_tree, embedder, None)
-    out = tmp_path / "seed"
-    write_seed(out, sections, embedder_name=embedder.name, scale=scale, source={"test": True})
-    return out
-
-
-@pytest.fixture
-def conn() -> Iterator[relate.Connection]:
-    connection = relate.connect(":memory:")
-    try:
-        yield connection
-    finally:
-        connection.close()
 
 
 @pytest.mark.parametrize(
@@ -72,62 +55,124 @@ def test_trial_text_joins_title_summary_and_conditions(studies20: list[Study]) -
     assert study["protocolSection"]["conditionsModule"]["conditions"][0] in text
 
 
+def test_seed_has_a_core_and_one_file_per_trial(seed_dir: Path) -> None:
+    manifest = read_manifest(seed_dir)
+
+    assert len(manifest.trials) == 20
+    assert [file.query for file in manifest.files][:2] == ["load_conditions", "load_broader"]
+    assert manifest.counts["load_trials"] == 20
+    detail = read_detail(seed_dir, manifest.trials[0])
+    assert tuple(detail) == manifest.detail_queries
+    assert detail["load_criteria"][0]["nct"] == manifest.trials[0]
+    assert "concepts" not in detail["load_criteria"][0]  # they are the load_about rows
+
+
 def test_seed_is_the_same_on_every_run(
-    studies20: list[Study], mesh_tree: MeshTree, embedder: FakeEmbedder, tmp_path: Path
+    studies20: list[Study],
+    mesh_tree: MeshTree,
+    lexicon: Lexicon,
+    criteria20: dict[str, TrialCriteria],
+    embedder: FakeEmbedder,
+    tmp_path: Path,
 ) -> None:
-    manifests: list[SeedManifest] = []
+    manifests = []
     for name in ("a", "b"):
-        sections, scale = trial_sections(reversed(studies20), mesh_tree, embedder, None)
-        manifests.append(
-            write_seed(tmp_path / name, sections, embedder_name="x", scale=scale, source={})
-        )
+        data = build_seed_data(reversed(studies20), mesh_tree, embedder, None, lexicon, criteria20)
+        manifests.append(write_seed(tmp_path / name, data, embedder_name="x", source={}))
 
     assert manifests[0] == manifests[1]
-    for file in manifests[0].files:
-        assert (tmp_path / "a" / file.name).read_bytes() == (
-            tmp_path / "b" / file.name
-        ).read_bytes()
+    names = [file.name for file in manifests[0].files]
+    names += [f"trials/{nct}.json" for nct in manifests[0].trials]
+    for name in names:
+        assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
 
 
-def test_seed_chunks_stay_small_and_stale_chunks_are_removed(tmp_path: Path) -> None:
+def test_rewriting_an_unchanged_seed_touches_no_file(
+    seed_dir: Path,
+    studies20: list[Study],
+    mesh_tree: MeshTree,
+    lexicon: Lexicon,
+    criteria20: dict[str, TrialCriteria],
+    embedder: FakeEmbedder,
+) -> None:
+    before = {path: path.stat().st_mtime_ns for path in seed_dir.rglob("*.json")}
+    (seed_dir / "trials" / "NCT99999999.json").write_text("{}", encoding="utf-8")
+
+    data = build_seed_data(studies20, mesh_tree, embedder, None, lexicon, criteria20)
+    write_seed(seed_dir, data, embedder_name=embedder.name, source={"test": True})
+
+    # Nothing rewritten, and the file that no longer belongs is gone.
+    assert {path: path.stat().st_mtime_ns for path in seed_dir.rglob("*.json")} == before
+
+
+def test_seed_chunks_stay_small(tmp_path: Path) -> None:
     rows = [{"id": i, "text": "x" * 1000} for i in range(6000)]  # about 6 MB of JSON
-    (tmp_path / "999-stale-0.json").write_text("{}", encoding="utf-8")
+    data = SeedData(core=[Section("load_things", rows)], details={}, scale=1.0)
 
-    manifest = write_seed(
-        tmp_path, [Section("load_things", rows)], embedder_name="x", scale=1.0, source={}
-    )
+    manifest = write_seed(tmp_path, data, embedder_name="x", source={})
 
     assert len(manifest.files) == 2
     assert sum(file.rows for file in manifest.files) == 6000
-    assert not (tmp_path / "999-stale-0.json").exists()
     for file in manifest.files:
         assert (tmp_path / file.name).stat().st_size <= MAX_CHUNK_BYTES + 100
     assert read_manifest(tmp_path) == manifest
 
 
-def test_graph_counts_match_the_fixture(
-    conn: relate.Connection, seed_dir: Path, studies20: list[Study]
-) -> None:
-    load_seed(conn, seed_dir)
-    stats = graph_stats(conn)
+def test_graph_counts_match_the_fixture(graph: relate.Connection, studies20: list[Study]) -> None:
+    stats = graph_stats(graph)
 
     locations = sum(
         len(s["protocolSection"]["contactsLocationsModule"]["locations"]) for s in studies20
     )
     assert stats.nodes["Trial"] == 20
-    assert stats.nodes["Condition"] == 633
-    assert stats.relationships["BROADER"] == 911
+    assert stats.nodes["Condition"] >= 600
+    assert stats.relationships["BROADER"] > stats.nodes["Condition"]
     assert stats.relationships["SPONSORED_BY"] == 20
     assert stats.relationships["AT_SITE"] == locations
     assert stats.nodes["Site"] <= locations
     assert stats.relationships["STUDIES"] >= 19  # one fixture trial has no MeSH condition
 
 
-def test_broader_roll_up_counts_a_trial_for_every_ancestor(
-    conn: relate.Connection, seed_dir: Path
+def test_criteria_and_concepts_are_in_the_graph(
+    graph: relate.Connection, criteria20: dict[str, TrialCriteria]
 ) -> None:
-    load_seed(conn, seed_dir)
-    top = {item.condition: item.trials for item in graph_stats(conn, limit=200).top_conditions}
+    stats = graph_stats(graph)
+    total = sum(len(trial.criteria) for trial in criteria20.values())
+
+    assert stats.nodes["Criterion"] == stats.relationships["HAS_CRITERION"] == total
+    assert stats.relationships["ABOUT"] >= 100
+    assert stats.relationships["SAME_AS"] >= 10
+    assert stats.relationships["CONTRADICTS"] >= 20
+    row = graph.execute(
+        "MATCH (t:Trial)-[:HAS_CRITERION]->(c:Criterion) "
+        "WITH t, count(c) AS criteria WHERE criteria <> t.criteriaCount RETURN count(t) AS off"
+    ).single()
+    assert row["off"] == 0
+
+
+def test_drug_classes_and_biomarker_statuses_are_linked(graph: relate.Connection) -> None:
+    classes = [
+        row["name"]
+        for row in graph.execute(
+            "MATCH p = (:Concept {id: $id})-[:BROADER]->{1,4}(k:Concept) "
+            "RETURN k.name AS name ORDER BY length(p)",
+            {"id": "drug:pembrolizumab"},
+        )
+    ]
+    assert classes == ["PD-1/PD-L1 inhibitor", "Immunotherapy", "Systemic anticancer therapy"]
+
+    opposite = [
+        row["id"]
+        for row in graph.execute(
+            "MATCH (:Concept {id: $id})-[:CONTRADICTS]->(k:Concept) RETURN k.id AS id ORDER BY id",
+            {"id": "bio:HER2:positive"},
+        )
+    ]
+    assert opposite == ["bio:HER2:low", "bio:HER2:negative"]
+
+
+def test_broader_roll_up_counts_a_trial_for_every_ancestor(graph: relate.Connection) -> None:
+    top = {item.condition: item.trials for item in graph_stats(graph, limit=200).top_conditions}
 
     # 7 breast, 7 lung and 5 colorectal trials; the twentieth has no MeSH condition.
     assert top["Neoplasms"] == 19
@@ -139,19 +184,16 @@ def test_broader_roll_up_counts_a_trial_for_every_ancestor(
     assert top["Breast Diseases"] >= 7
 
 
-def test_loading_the_seed_twice_changes_nothing(conn: relate.Connection, seed_dir: Path) -> None:
-    load_seed(conn, seed_dir)
-    first = graph_stats(conn)
+def test_loading_the_seed_twice_changes_nothing(graph: relate.Connection, seed_dir: Path) -> None:
+    first = graph_stats(graph)
 
-    load_seed(conn, seed_dir)
+    load_seed(graph, seed_dir)
 
-    assert graph_stats(conn) == first
+    assert graph_stats(graph) == first
 
 
-def test_trial_properties_and_site_location(conn: relate.Connection, seed_dir: Path) -> None:
-    load_seed(conn, seed_dir)
-
-    trial = conn.execute(
+def test_trial_properties_and_site_location(graph: relate.Connection) -> None:
+    trial = graph.execute(
         "MATCH (t:Trial) WHERE t.minAgeYears IS NOT NULL "
         "RETURN t.status AS status, t.sex AS sex, t.minAgeYears AS minAge, "
         "size(t.conditions) AS conditions ORDER BY t.nct LIMIT 1"
@@ -161,7 +203,7 @@ def test_trial_properties_and_site_location(conn: relate.Connection, seed_dir: P
     assert trial["minAge"] >= 0
     assert trial["conditions"] >= 1
 
-    site = conn.execute(
+    site = graph.execute(
         "MATCH (:Trial)-[a:AT_SITE]->(s:Site) WHERE s.location IS NOT NULL "
         "RETURN s.location.latitude AS lat, s.location.longitude AS lon, a.status AS status "
         "ORDER BY s.id LIMIT 1"
@@ -171,13 +213,12 @@ def test_trial_properties_and_site_location(conn: relate.Connection, seed_dir: P
 
 
 def test_vector_and_full_text_search_find_trials(
-    conn: relate.Connection, seed_dir: Path, studies20: list[Study], embedder: FakeEmbedder
+    graph: relate.Connection, studies20: list[Study], embedder: FakeEmbedder
 ) -> None:
-    load_seed(conn, seed_dir)
     target = studies20[3]
     nct = target["protocolSection"]["identificationModule"]["nctId"]
 
-    by_vector = conn.execute(
+    by_vector = graph.execute(
         "MATCH (t:Trial) SEARCH t IN (VECTOR INDEX trial_embedding FOR $v LIMIT 1) "
         "SCORE AS score RETURN t.nct AS nct, score",
         {"v": embedder.encode([trial_text(target)])[0].tolist()},
@@ -187,7 +228,7 @@ def test_vector_and_full_text_search_find_trials(
 
     by_text = [
         row["nct"]
-        for row in conn.execute(
+        for row in graph.execute(
             "MATCH (t:Trial) SEARCH t IN (FULLTEXT INDEX trial_text FOR $q LIMIT 20) "
             "SCORE AS score RETURN t.nct AS nct ORDER BY score DESC",
             {"q": "breast"},

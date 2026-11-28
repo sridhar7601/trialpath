@@ -21,7 +21,8 @@ from pipeline.fetch_mesh import load_mesh_tree
 from pipeline.fetch_trials import load_manifest, snapshot_studies
 from pipeline.graph import GraphStats, build_store
 from pipeline.logs import configure_logging
-from pipeline.seed import MANIFEST, SeedManifest, read_manifest, trial_sections, write_seed
+from pipeline.parse_criteria import load_lexicon, read_criteria
+from pipeline.seed import MANIFEST, SeedManifest, build_seed_data, read_manifest, write_seed
 
 logger = logging.getLogger(__name__)
 
@@ -40,15 +41,24 @@ def export_seed(settings: Settings, embedder: Embedder | None = None) -> SeedMan
     if manifest is None or tree is None:
         return None
     embedder = embedder or MiniLMEmbedder()
-    sections, scale = trial_sections(
-        snapshot_studies(settings, manifest), tree, embedder, settings.embedding_cache_dir
+    lexicon, _ = load_lexicon(settings)
+    criteria = {trial.nct: trial for trial in read_criteria(settings)}
+    if not criteria:
+        logger.warning("No parsed criteria in %s: run `make parse`.", settings.criteria_dir)
+    data = build_seed_data(
+        snapshot_studies(settings, manifest),
+        tree,
+        embedder,
+        settings.embedding_cache_dir,
+        lexicon,
+        criteria,
     )
     return write_seed(
         settings.seed_dir,
-        sections,
+        data,
         embedder_name=embedder.name,
-        scale=scale,
         source={
+            "parser": next(iter(criteria.values())).parser if criteria else None,
             "trialsFetchedAt": manifest.fetched_at,
             "trialsDataTimestamp": manifest.data_timestamp,
             "trialCount": manifest.count,
