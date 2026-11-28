@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<!DOCTYPE DescriptorRecordSet SYSTEM "https://www.nlm.nih.gov/databases/dtd/nlmdescriptorrecordset_20260101.dtd">
+<!-- A hand-made extract in the layout of the NLM MeSH descriptor file (desc2026.xml). -->
+<DescriptorRecordSet LanguageCode="eng">
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D009369</DescriptorUI>
+    <DescriptorName><String>Neoplasms</String></DescriptorName>
+    <TreeNumberList><TreeNumber>C04</TreeNumber></TreeNumberList>
+  </DescriptorRecord>
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D009371</DescriptorUI>
+    <DescriptorName><String>Neoplasms by Site</String></DescriptorName>
+    <TreeNumberList><TreeNumber>C04.588</TreeNumber></TreeNumberList>
+  </DescriptorRecord>
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D001943</DescriptorUI>
+    <DescriptorName><String>Breast Neoplasms</String></DescriptorName>
+    <TreeNumberList>
+      <TreeNumber>C17.800.090.500</TreeNumber>
+      <TreeNumber>C04.588.180</TreeNumber>
+    </TreeNumberList>
+  </DescriptorRecord>
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D017437</DescriptorUI>
+    <DescriptorName><String>Skin and Connective Tissue Diseases</String></DescriptorName>
+    <TreeNumberList><TreeNumber>C17</TreeNumber></TreeNumberList>
+  </DescriptorRecord>
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D012871</DescriptorUI>
+    <DescriptorName><String>Skin Diseases</String></DescriptorName>
+    <TreeNumberList><TreeNumber>C17.800</TreeNumber></TreeNumberList>
+  </DescriptorRecord>
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D001941</DescriptorUI>
+    <DescriptorName><String>Breast Diseases</String></DescriptorName>
+    <TreeNumberList><TreeNumber>C17.800.090</TreeNumber></TreeNumberList>
+  </DescriptorRecord>
+  <!-- A disease no trial in the tests names: read, but not kept. -->
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D003920</DescriptorUI>
+    <DescriptorName><String>Diabetes Mellitus</String></DescriptorName>
+    <TreeNumberList>
+      <TreeNumber>C18.452.394.750</TreeNumber>
+      <TreeNumber>C19.246</TreeNumber>
+    </TreeNumberList>
+  </DescriptorRecord>
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D006728</DescriptorUI>
+    <DescriptorName><String>Hormones</String></DescriptorName>
+    <TreeNumberList><TreeNumber>D06.472</TreeNumber></TreeNumberList>
+  </DescriptorRecord>
+  <!-- A drug with a nested reference to another descriptor, as in the real file. -->
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D016729</DescriptorUI>
+    <DescriptorName><String>Leuprolide</String></DescriptorName>
+    <PharmacologicalActionList>
+      <PharmacologicalAction>
+        <DescriptorReferredTo>
+          <DescriptorUI>D018931</DescriptorUI>
+          <DescriptorName><String>Antineoplastic Agents, Hormonal</String></DescriptorName>
+        </DescriptorReferredTo>
+      </PharmacologicalAction>
+    </PharmacologicalActionList>
+    <TreeNumberList><TreeNumber>D06.472.699</TreeNumber></TreeNumberList>
+  </DescriptorRecord>
+  <!-- A procedure (branch E): outside C and D, so it is not read at all. -->
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D004358</DescriptorUI>
+    <DescriptorName><String>Drug Therapy</String></DescriptorName>
+    <TreeNumberList><TreeNumber>E02.319</TreeNumber></TreeNumberList>
+  </DescriptorRecord>
+  <!-- Made up for the test: one tree number in E and one in D. Only the D number is kept. -->
+  <DescriptorRecord DescriptorClass="1">
+    <DescriptorUI>D999999</DescriptorUI>
+    <DescriptorName><String>Mixed Branch Example</String></DescriptorName>
+    <TreeNumberList>
+      <TreeNumber>E05.999</TreeNumber>
+      <TreeNumber>D06.472.111</TreeNumber>
+    </TreeNumberList>
+  </DescriptorRecord>
+</DescriptorRecordSet>

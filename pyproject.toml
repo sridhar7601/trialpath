@@ -1,0 +1,61 @@
+[project]
+name = "trialpath"
+version = "0.1.0"
+description = "Private, explainable clinical-trial matching on an embedded Relate graph."
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    # Pinned to the same release as the relate CLI and @relate/relate-wasm (docs/VERSIONS.md).
+    "relate-db==1.4.0",
+    "rich>=15.0.0",
+    "sentence-transformers>=6.3.0",
+    "tenacity>=9.2.1",
+    # Listed directly so the CPU-only build can be chosen on Linux (see tool.uv.sources).
+    "torch>=2.15.0",
+    "typer>=0.29.3",
+]
+
+# sentence-transformers needs PyTorch. On Linux the default wheel brings several GB of
+# GPU libraries that this project never uses, so Linux installs the CPU-only build.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pipeline"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "PTH", "RUF"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["pipeline", "tests"]
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]

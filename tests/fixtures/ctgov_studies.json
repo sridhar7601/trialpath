@@ -1,0 +1,214 @@
+[
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT06512207",
+        "briefTitle": "A Study on the Efficacy of Androgen Deprivation Therapy Combined With Anti-PD-1 Therapy in Advanced Lung Cancer",
+        "officialTitle": "A Clinical Investigation on the Efficacy of Leuprorelin Acetate (Androgen Deprivation Therapy) Combined With Sintilimab (Anti-PD-1) in Advanced Lung Cancer"
+      },
+      "statusModule": {
+        "overallStatus": "RECRUITING",
+        "lastUpdatePostDateStruct": {
+          "date": "2025-09-09"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "leadSponsor": {
+          "name": "Jinzhou Medical University",
+          "class": "OTHER"
+        }
+      },
+      "descriptionModule": {
+        "briefSummary": "Androgen Deprivation Therapy (ADT) triggers thymic revitalization and increases thymic output, enhancing baseline anti-tumor immunity and responses to immunotherapies. Anti-tumor synergism has been identified by combining ADT with anti-PD-1 immunotherapy for androgen-independent tumors. This study is to investigate the combination of Leuprorelin ADT and Sintilimab (anti-PD-1) therapy in patients with advanced lung cancer."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "NSCLC, Stage III",
+          "NSCLC, Stage IV"
+        ],
+        "keywords": [
+          "Androgen Deprivation Therapy （ADT）",
+          "Leuprorelin acetate",
+          "NSCLC",
+          "PD-1 inhibitor"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ]
+      },
+      "armsInterventionsModule": {
+        "interventions": [
+          {
+            "type": "DRUG",
+            "name": "Leuprorelin acetate + Sintilimab"
+          },
+          {
+            "type": "DRUG",
+            "name": "Sintilimab"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "3.Inclusion Criteria:\n\n1. Male patients aged ≥60 years.\n2. ECOG performance status score of 0 \\~1.\n3. Expected survival time of more than 3 months.\n4. Histologically or cytologically diagnosed advanced lung cancer according to the TNM staging system established by AJCC.\n5. Patients who have not previously received any anti-PD-1 treatment.\n6. Patients with adequate bone marrow function, no significant hepatic, renal, or coagulation dysfunction as per laboratory test criteria.\n7. At least one tumor lesion meeting the following criteria:\n\n   * No prior local treatments such as radiotherapy\n   * Not biopsied during the screening period (if biopsy needed, baseline tumor assessment at least 14 days after the screening biopsy).\n   * Measurable at baseline (longest diameter of the lesion ≥10 mm; For a lymph node, short diameter ≥15 mm).\n   * If only one measurable lesion, no prior local treatments such as radiotherapy.\n8. Ability to understand and voluntarily sign a written informed consent form.\n9. Willingness to follow the study protocol and follow-up examinations.\n\nExclusion Criteria:\n\n* Exclusion of cases that do not meet the inclusion criteria",
+        "healthyVolunteers": false,
+        "sex": "MALE",
+        "minimumAge": "60 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "facility": "The Third Oncology Ward, First Affiliated Hospital of Zhengzhou University",
+            "status": "RECRUITING",
+            "city": "Zhengzhou",
+            "state": "Henan",
+            "country": "China",
+            "geoPoint": {
+              "lat": 34.75778,
+              "lon": 113.64861
+            }
+          }
+        ]
+      }
+    },
+    "derivedSection": {
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D002289",
+            "term": "Carcinoma, Non-Small-Cell Lung"
+          }
+        ]
+      },
+      "interventionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D016729",
+            "term": "Leuprolide"
+          },
+          {
+            "id": "C000632826",
+            "term": "sintilimab"
+          },
+          {
+            "id": "C000711728",
+            "term": "spartalizumab"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "protocolSection": {
+      "identificationModule": {
+        "nctId": "NCT05378334",
+        "briefTitle": "Efficacy and Safety of HGXJT in Bone Metastatic NSCLC Patients",
+        "officialTitle": "Efficacy and Safety of Bone-protecting and Mass-dispersesing Decoction (HuGuXiaoJiTang, HGXJT) Combining With ICIs in Bone Metastatic NSCLC Patients"
+      },
+      "statusModule": {
+        "overallStatus": "RECRUITING",
+        "lastUpdatePostDateStruct": {
+          "date": "2026-03-10"
+        }
+      },
+      "sponsorCollaboratorsModule": {
+        "leadSponsor": {
+          "name": "Guangzhou University of Traditional Chinese Medicine",
+          "class": "OTHER"
+        }
+      },
+      "descriptionModule": {
+        "briefSummary": "This is a double-blind, randomized controlled study evaluating the efficacy and safety of HGXJT in combination with ICI-based standard treatment in lung cancer patients with bone metastases. Enrolled participates will randomly receive HGXJT or placebo during the first 4-6 cycles of ICI-based standard treatment."
+      },
+      "conditionsModule": {
+        "conditions": [
+          "Non-small Cell Lung Cancer"
+        ],
+        "keywords": [
+          "Non-Small Cell Lung Cancer",
+          "Bone Metastatic",
+          "Immune Checkpoint Inhibitors",
+          "Chinese Formula",
+          "Efficacy",
+          "Safety"
+        ]
+      },
+      "designModule": {
+        "studyType": "INTERVENTIONAL",
+        "phases": [
+          "NA"
+        ]
+      },
+      "armsInterventionsModule": {
+        "interventions": [
+          {
+            "type": "DRUG",
+            "name": "ICI"
+          },
+          {
+            "type": "DRUG",
+            "name": "Chemotherapy"
+          },
+          {
+            "type": "DRUG",
+            "name": "Placebo"
+          },
+          {
+            "type": "DRUG",
+            "name": "Bone-protecting and Mass-dispersesing Decoction"
+          }
+        ]
+      },
+      "eligibilityModule": {
+        "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients with non-small cell lung cancer diagnosed by histopathology or cytopathology.\n2. Presence of bone metastases.\n3. EGFR/ALK gene wild type.\n4. No prior treatment with PD-1 inhibitors (combination or monotherapy)\n5. Those who have not received prior antitumor therapy or have not received further antitumor therapy after failure of first-line antitumor therapy.\n6. PS score (ECOG) ≤ 2 points\n7. Normal hepatic and renal function.\n\n   Normal hepatic function: total serum bilirubin level ≤ 1.5 times of the upper limit of normal value(ULN), serum serum aspartate aminotransferase(AST) \\& alanine aminotransferase(ALT) ≤ 2.5 times ULN\n\n   Normal renal function: serum creatinine ≤ 1.5 mg/dl (133 μmol/L) and/or creatinine clearance ≥ 60 ml/min.\n8. Presence of at least one assessable lesion.\n9. Signed informed consent, patient willing to accept this regimen, able to adhere to the medication, and good compliance.\n\nExclusion Criteria:\n\n1. Unable to complete the baseline assessment form\n2. Combination of other serious illnesses, including uncontrolled active infection, severe electrolyte disturbances, and significant bleeding tendencies.\n3. Pregnant or lactating women.\n4. Combined autoimmune diseases, hematologic disorders, or long-term use of hormones or immunosuppressive drugs.\n5. Combination of other uncontrolled tumors.\n6. Combination of severe brain or mental illness that affects the patient's ability to self-report.\n7. Combined organ transplant history (including bone marrow autotransplantation and peripheral stem cell transplantation).\n8. Those who are legally incompetent and whose medical or ethical reasons affect the continuation of the research.",
+        "healthyVolunteers": true,
+        "sex": "ALL",
+        "minimumAge": "18 Years",
+        "maximumAge": "75 Years",
+        "stdAges": [
+          "ADULT",
+          "OLDER_ADULT"
+        ]
+      },
+      "contactsLocationsModule": {
+        "locations": [
+          {
+            "facility": "Guangdong Provincial Hospital of Traditional Chinese Medicine",
+            "status": "RECRUITING",
+            "city": "Guangzhou",
+            "state": "Guangdong",
+            "country": "China",
+            "geoPoint": {
+              "lat": 23.11667,
+              "lon": 113.25
+            }
+          }
+        ]
+      }
+    },
+    "derivedSection": {
+      "conditionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D002289",
+            "term": "Carcinoma, Non-Small-Cell Lung"
+          }
+        ]
+      },
+      "interventionBrowseModule": {
+        "meshes": [
+          {
+            "id": "D004358",
+            "term": "Drug Therapy"
+          }
+        ]
+      }
+    }
+  }
+]

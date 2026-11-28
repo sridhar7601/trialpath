@@ -1,0 +1,39 @@
+# Secrets: never commit keys
+.env
+.env.*
+!.env.example
+*-key.json
+service-account*.json
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+web/dist/
+
+# Data: raw downloads and caches are rebuilt by `make data`; parsed criteria are committed
+data/raw/
+data/cache/
+
+# Relate stores are built by `make graph` and published as a GitHub Release
+*.rl
+!tests/fixtures/**/*.rl
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code local settings
+.claude/settings.local.json
